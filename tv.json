@@ -1,33 +1,33 @@
 {
-  "giorno": "2026-11-28",
-  "generato": "2026-11-28T09:00:00+01:00",
-  "titolo": "Sabato con Inter-Genoa, Real Madrid, F1 in Qatar e Ballando con le Stelle",
+  "giorno": "2026-11-29",
+  "generato": "2026-11-29T09:00:00+01:00",
+  "titolo": "Domenica con Como-Juventus, Porto-Sporting, F1 Qatar su TV8 e Report",
   "in_evidenza": [
-    {"ora": "20:45", "canale": "Sky Sport Uno / Sky Sport Calcio / DAZN", "titolo": "Serie A: Inter – Genoa", "tipo": "partita", "nota": "Posticipo del sabato della 13ª giornata a San Siro"},
-    {"ora": "21:00", "canale": "DAZN", "titolo": "Liga: Real Madrid – Alavés", "tipo": "partita", "nota": "Serata del Bernabéu in diretta su DAZN"},
-    {"ora": "21:25", "canale": "TV8", "titolo": "F1 GP Qatar: Qualifiche", "tipo": "sport", "nota": "In chiaro dopo la diretta Sky delle 18:55"},
-    {"ora": "20:35", "canale": "La7", "titolo": "In altre parole", "tipo": "inchiesta", "nota": "Gramellini tra attualità, ospiti e approfondimento"},
-    {"ora": "21:30", "canale": "Rai 1", "titolo": "Ballando con le Stelle", "tipo": "show", "nota": "Milly Carlucci e la gara di ballo del sabato"}
+    {"ora": "20:45", "canale": "DAZN", "titolo": "Serie A: Como – Juventus", "tipo": "partita", "nota": "Posticipo domenicale della 13ª giornata al Sinigaglia"},
+    {"ora": "21:30", "canale": "DAZN", "titolo": "Liga Portugal: Porto – Sporting Lisbona", "tipo": "partita", "nota": "Il Clássico portoghese in diretta"},
+    {"ora": "21:30", "canale": "TV8", "titolo": "F1 GP Qatar: la gara", "tipo": "sport", "nota": "Differita in chiaro della gara di Lusail"},
+    {"ora": "21:00", "canale": "Rai 3", "titolo": "Report", "tipo": "inchiesta", "nota": "Ranucci su finanza e imprese, focus Banca Progetto"},
+    {"ora": "21:30", "canale": "Rete 4", "titolo": "Fuori dal coro", "tipo": "inchiesta", "nota": "Mario Giordano tra politica, economia e cronaca"}
   ],
   "cult": [
-    {"titolo": "Mad Max: Fury Road", "anno": 2015, "rt": 97, "nota": "Inseguimento nel deserto lungo due ore: action perfetto"},
-    {"titolo": "Ritorno al futuro", "anno": 1985, "rt": 93, "nota": "Marty, Doc e la DeLorean: avventura senza tempo"},
-    {"titolo": "Nightmare Before Christmas", "anno": 1993, "rt": 95, "nota": "Jack Skeletron rapisce il Natale: stop-motion d'autore"}
+    {"titolo": "Lo squalo", "anno": 1975, "rt": 97, "nota": "Spielberg, Amity e lo squalo: il primo blockbuster"},
+    {"titolo": "Il cavaliere oscuro", "anno": 2008, "rt": 94, "nota": "Batman contro il Joker di Heath Ledger"},
+    {"titolo": "Coraline e la porta magica", "anno": 2009, "rt": 91, "nota": "Stop-motion Laika: un altro mondo dietro la porta"}
   ],
   "film_gratis": [
-    {"ora": "21:14", "canale": "Iris", "titolo": "Rapimento e riscatto", "anno": 2000, "nota": "Russell Crowe negoziatore di sequestri in Sudamerica"},
-    {"ora": "21:30", "canale": "Rete 4", "titolo": "Red", "anno": 2010, "nota": "Bruce Willis agente in pensione torna in azione"},
-    {"ora": "21:10", "canale": "Rai Movie", "titolo": "Piedone d'Egitto", "anno": 1980, "nota": "Bud Spencer commissario a spasso tra le piramidi"},
-    {"ora": "21:08", "canale": "Twentyseven", "titolo": "Airport", "anno": 1970, "nota": "Capostipite dei catastrofici con Burt Lancaster e Dean Martin"}
+    {"ora": "21:14", "canale": "Iris", "titolo": "Blood Diamond – Diamanti di sangue", "anno": 2006, "nota": "DiCaprio e Hounsou nella Sierra Leone in guerra"},
+    {"ora": "21:15", "canale": "La7 Cinema", "titolo": "Entrapment", "anno": 1999, "nota": "Ladri di classe e agente assicurativa a caccia di un Rembrandt"},
+    {"ora": "21:10", "canale": "Rai Movie", "titolo": "L'immortale", "anno": 2010, "nota": "Jean Reno ex boss marsigliese in cerca di vendetta"},
+    {"ora": "21:20", "canale": "Cielo", "titolo": "Chaos", "anno": 2005, "nota": "Statham e Phillippe contro una banda di rapinatori"}
   ],
   "fonti": [
-    "https://www.maridacaterini.it/programmazione-tv/498209-stasera-in-tv-sabato-28-novembre-2026-cosa-vedere-guida-tv.html",
-    "https://www.dituttounpop.it/guida-tv-sabato-28-novembre-2026-cosa-vedere-stasera-in-tv/",
-    "https://cpop.it/notizie/guida-tv-sabato-28-novembre-2026-cosa-vedere-stasera-in-tv",
-    "https://cpop.it/notizie/sport-in-tv-oggi-sabato-28-novembre-2026-orari-e-canali-di-calcio-motori-e-volley",
-    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-sabato-28-novembre-serie-a-motogp-sci-alpino-e-rugby-982091",
-    "https://www.rottentomatoes.com/m/mad_max_fury_road",
-    "https://www.rottentomatoes.com/m/back_to_the_future",
-    "https://www.rottentomatoes.com/m/the_nightmare_before_christmas"
+    "https://www.maridacaterini.it/programmazione-tv/498304-stasera-in-tv-29-novembre-2026-programmi-film.html",
+    "https://www.dituttounpop.it/guida-tv-domenica-29-novembre-2026-cosa-vedere-stasera-in-tv/",
+    "https://cpop.it/notizie/guida-tv-domenica-29-novembre-2026-cosa-vedere-stasera-in-tv",
+    "https://cpop.it/notizie/sport-in-tv-oggi-domenica-29-novembre-2026-orari-e-canali-di-calcio-motori-e-volley",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-domenica-29-novembre-serie-a-f1-motogp-sci-alpino-e-basket-982226",
+    "https://www.rottentomatoes.com/m/jaws",
+    "https://www.rottentomatoes.com/m/the_dark_knight",
+    "https://www.rottentomatoes.com/m/coraline"
   ]
 }
