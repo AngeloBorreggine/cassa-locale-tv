@@ -1,33 +1,33 @@
 {
-  "giorno": "2026-11-29",
-  "generato": "2026-11-29T09:00:00+01:00",
-  "titolo": "Domenica con Como-Juventus, Porto-Sporting, F1 Qatar su TV8 e Report",
+  "giorno": "2026-11-30",
+  "generato": "2026-11-30T09:00:00+01:00",
+  "titolo": "Lunedì con Cagliari-Milan, finale del GF Vip, Giletti e Porro",
   "in_evidenza": [
-    {"ora": "20:45", "canale": "DAZN", "titolo": "Serie A: Como – Juventus", "tipo": "partita", "nota": "Posticipo domenicale della 13ª giornata al Sinigaglia"},
-    {"ora": "21:30", "canale": "DAZN", "titolo": "Liga Portugal: Porto – Sporting Lisbona", "tipo": "partita", "nota": "Il Clássico portoghese in diretta"},
-    {"ora": "21:30", "canale": "TV8", "titolo": "F1 GP Qatar: la gara", "tipo": "sport", "nota": "Differita in chiaro della gara di Lusail"},
-    {"ora": "21:00", "canale": "Rai 3", "titolo": "Report", "tipo": "inchiesta", "nota": "Ranucci su finanza e imprese, focus Banca Progetto"},
-    {"ora": "21:30", "canale": "Rete 4", "titolo": "Fuori dal coro", "tipo": "inchiesta", "nota": "Mario Giordano tra politica, economia e cronaca"}
+    {"ora": "20:45", "canale": "DAZN", "titolo": "Serie A: Cagliari – Milan", "tipo": "partita", "nota": "Posticipo che chiude la 13ª giornata, anche su DAZN 1 (Sky 214)"},
+    {"ora": "21:15", "canale": "Rai 3", "titolo": "Lo Stato delle Cose", "tipo": "inchiesta", "nota": "Massimo Giletti tra politica e cronaca, interviste e testimonianze"},
+    {"ora": "21:35", "canale": "Rete 4", "titolo": "Quarta Repubblica", "tipo": "inchiesta", "nota": "Nicola Porro su politica, economia e attualità"},
+    {"ora": "21:20", "canale": "Canale 5", "titolo": "Grande Fratello Vip – La finale", "tipo": "show", "nota": "Ilary Blasi conduce, il televoto decide il vincitore"},
+    {"ora": "21:50", "canale": "TV8", "titolo": "GialappaShow", "tipo": "show", "nota": "Gialappa's Band e Mago Forest, comicità a raffica"}
   ],
   "cult": [
-    {"titolo": "Lo squalo", "anno": 1975, "rt": 97, "nota": "Spielberg, Amity e lo squalo: il primo blockbuster"},
-    {"titolo": "Il cavaliere oscuro", "anno": 2008, "rt": 94, "nota": "Batman contro il Joker di Heath Ledger"},
-    {"titolo": "Coraline e la porta magica", "anno": 2009, "rt": 91, "nota": "Stop-motion Laika: un altro mondo dietro la porta"}
+    {"titolo": "Trappola di cristallo", "anno": 1988, "rt": 94, "nota": "Bruce Willis contro Hans Gruber nel Nakatomi Plaza"},
+    {"titolo": "Edge of Tomorrow – Senza domani", "anno": 2014, "rt": 91, "nota": "Tom Cruise ed Emily Blunt rivivono la stessa battaglia"},
+    {"titolo": "Toy Story – Il mondo dei giocattoli", "anno": 1995, "rt": 100, "nota": "Woody e Buzz: il primo lungometraggio Pixar"}
   ],
   "film_gratis": [
-    {"ora": "21:14", "canale": "Iris", "titolo": "Blood Diamond – Diamanti di sangue", "anno": 2006, "nota": "DiCaprio e Hounsou nella Sierra Leone in guerra"},
-    {"ora": "21:15", "canale": "La7 Cinema", "titolo": "Entrapment", "anno": 1999, "nota": "Ladri di classe e agente assicurativa a caccia di un Rembrandt"},
-    {"ora": "21:10", "canale": "Rai Movie", "titolo": "L'immortale", "anno": 2010, "nota": "Jean Reno ex boss marsigliese in cerca di vendetta"},
-    {"ora": "21:20", "canale": "Cielo", "titolo": "Chaos", "anno": 2005, "nota": "Statham e Phillippe contro una banda di rapinatori"}
+    {"ora": "21:06", "canale": "Twentyseven", "titolo": "The Blues Brothers", "anno": 1980, "nota": "Belushi e Aykroyd in missione per conto di Dio"},
+    {"ora": "21:22", "canale": "Rai 5", "titolo": "Past Lives", "anno": 2023, "nota": "Celine Song: due amici d'infanzia si ritrovano, delicatissimo"},
+    {"ora": "21:10", "canale": "Rai Movie", "titolo": "Pronti a morire", "anno": 1995, "nota": "Western di Raimi: Sharon Stone in un torneo di duelli"},
+    {"ora": "21:20", "canale": "Italia 1", "titolo": "Fast & Furious 9 – The Fast Saga", "anno": 2021, "nota": "Dom Toretto contro il fratello Jakob, azione pura"}
   ],
   "fonti": [
-    "https://www.maridacaterini.it/programmazione-tv/498304-stasera-in-tv-29-novembre-2026-programmi-film.html",
-    "https://www.dituttounpop.it/guida-tv-domenica-29-novembre-2026-cosa-vedere-stasera-in-tv/",
-    "https://cpop.it/notizie/guida-tv-domenica-29-novembre-2026-cosa-vedere-stasera-in-tv",
-    "https://cpop.it/notizie/sport-in-tv-oggi-domenica-29-novembre-2026-orari-e-canali-di-calcio-motori-e-volley",
-    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-domenica-29-novembre-serie-a-f1-motogp-sci-alpino-e-basket-982226",
-    "https://www.rottentomatoes.com/m/jaws",
-    "https://www.rottentomatoes.com/m/the_dark_knight",
-    "https://www.rottentomatoes.com/m/coraline"
+    "https://www.maridacaterini.it/programmazione-tv/498332-stasera-in-tv-30-novembre-2026-programmi-film.html",
+    "https://www.mymovies.it/cinemanews/2026/197646/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-lunedi-30-novembre-2026-orari-e-canali-di-calcio-tennis-e-basket",
+    "https://cpop.it/notizie/dove-vedere-cagliari-milan-stasera-30-novembre-2026-orario-tv-e-streaming",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-lunedi-30-novembre-posticipi-serie-a-e-serie-c-basket-e-italdonne-u-23-982353",
+    "https://www.rottentomatoes.com/m/die_hard",
+    "https://www.rottentomatoes.com/m/live_die_repeat_edge_of_tomorrow",
+    "https://www.rottentomatoes.com/m/toy_story"
   ]
 }

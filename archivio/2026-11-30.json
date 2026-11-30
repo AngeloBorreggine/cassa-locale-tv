@@ -1,0 +1,33 @@
+{
+  "giorno": "2026-11-30",
+  "generato": "2026-11-30T09:00:00+01:00",
+  "titolo": "Lunedì con Cagliari-Milan, finale del GF Vip, Giletti e Porro",
+  "in_evidenza": [
+    {"ora": "20:45", "canale": "DAZN", "titolo": "Serie A: Cagliari – Milan", "tipo": "partita", "nota": "Posticipo che chiude la 13ª giornata, anche su DAZN 1 (Sky 214)"},
+    {"ora": "21:15", "canale": "Rai 3", "titolo": "Lo Stato delle Cose", "tipo": "inchiesta", "nota": "Massimo Giletti tra politica e cronaca, interviste e testimonianze"},
+    {"ora": "21:35", "canale": "Rete 4", "titolo": "Quarta Repubblica", "tipo": "inchiesta", "nota": "Nicola Porro su politica, economia e attualità"},
+    {"ora": "21:20", "canale": "Canale 5", "titolo": "Grande Fratello Vip – La finale", "tipo": "show", "nota": "Ilary Blasi conduce, il televoto decide il vincitore"},
+    {"ora": "21:50", "canale": "TV8", "titolo": "GialappaShow", "tipo": "show", "nota": "Gialappa's Band e Mago Forest, comicità a raffica"}
+  ],
+  "cult": [
+    {"titolo": "Trappola di cristallo", "anno": 1988, "rt": 94, "nota": "Bruce Willis contro Hans Gruber nel Nakatomi Plaza"},
+    {"titolo": "Edge of Tomorrow – Senza domani", "anno": 2014, "rt": 91, "nota": "Tom Cruise ed Emily Blunt rivivono la stessa battaglia"},
+    {"titolo": "Toy Story – Il mondo dei giocattoli", "anno": 1995, "rt": 100, "nota": "Woody e Buzz: il primo lungometraggio Pixar"}
+  ],
+  "film_gratis": [
+    {"ora": "21:06", "canale": "Twentyseven", "titolo": "The Blues Brothers", "anno": 1980, "nota": "Belushi e Aykroyd in missione per conto di Dio"},
+    {"ora": "21:22", "canale": "Rai 5", "titolo": "Past Lives", "anno": 2023, "nota": "Celine Song: due amici d'infanzia si ritrovano, delicatissimo"},
+    {"ora": "21:10", "canale": "Rai Movie", "titolo": "Pronti a morire", "anno": 1995, "nota": "Western di Raimi: Sharon Stone in un torneo di duelli"},
+    {"ora": "21:20", "canale": "Italia 1", "titolo": "Fast & Furious 9 – The Fast Saga", "anno": 2021, "nota": "Dom Toretto contro il fratello Jakob, azione pura"}
+  ],
+  "fonti": [
+    "https://www.maridacaterini.it/programmazione-tv/498332-stasera-in-tv-30-novembre-2026-programmi-film.html",
+    "https://www.mymovies.it/cinemanews/2026/197646/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-lunedi-30-novembre-2026-orari-e-canali-di-calcio-tennis-e-basket",
+    "https://cpop.it/notizie/dove-vedere-cagliari-milan-stasera-30-novembre-2026-orario-tv-e-streaming",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-lunedi-30-novembre-posticipi-serie-a-e-serie-c-basket-e-italdonne-u-23-982353",
+    "https://www.rottentomatoes.com/m/die_hard",
+    "https://www.rottentomatoes.com/m/live_die_repeat_edge_of_tomorrow",
+    "https://www.rottentomatoes.com/m/toy_story"
+  ]
+}
