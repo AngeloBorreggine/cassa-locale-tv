@@ -1,0 +1,35 @@
+{
+  "giorno": "2026-12-01",
+  "generato": "2026-12-01T09:00:00+01:00",
+  "titolo": "Martedì con Inter-Genoa in chiaro, Belve e la semifinale di X Factor",
+  "in_evidenza": [
+    {"ora": "21:00", "canale": "Canale 5", "titolo": "Coppa Italia: Inter – Genoa", "tipo": "partita", "nota": "Ottavi di finale da San Siro, in chiaro e su Mediaset Infinity"},
+    {"ora": "21:00", "canale": "Sky Sport Calcio", "titolo": "Premier League: Coventry City – Ipswich Town", "tipo": "partita", "nota": "In diretta anche su Sky Sport Uno"},
+    {"ora": "21:15", "canale": "La7", "titolo": "diMartedì", "tipo": "inchiesta", "nota": "Giovanni Floris tra politica e attualità"},
+    {"ora": "21:20", "canale": "Rai 2", "titolo": "Belve", "tipo": "show", "nota": "Francesca Fagnani con Tony Effe, Pellegrini e Morales"},
+    {"ora": "21:40", "canale": "TV8", "titolo": "X Factor 2026 – Semifinale", "tipo": "show", "nota": "Ultimo passo prima della finale del talent"}
+  ],
+  "cult": [
+    {"titolo": "Ghostbusters – Acchiappafantasmi", "anno": 1984, "rt": 95, "nota": "Murray, Aykroyd e Ramis a caccia di fantasmi a New York"},
+    {"titolo": "Terminator 2 – Il giorno del giudizio", "anno": 1991, "rt": 91, "nota": "Schwarzenegger protegge John Connor dal T-1000 di metallo liquido"},
+    {"titolo": "Alien", "anno": 1979, "rt": 93, "nota": "Ridley Scott, Sigourney Weaver e lo xenomorfo sulla Nostromo"}
+  ],
+  "film_gratis": [
+    {"ora": "21:18", "canale": "Rai 4", "titolo": "Civil War", "anno": 2024, "rt": 81, "nota": "Alex Garland: reporter attraverso un'America in guerra civile"},
+    {"ora": "21:10", "canale": "Rai Movie", "titolo": "Air – La storia del grande salto", "anno": 2023, "nota": "Damon e Affleck raccontano la nascita delle Air Jordan"},
+    {"ora": "21:24", "canale": "Italia 1", "titolo": "Mamma, ho perso l'aereo", "anno": 1990, "nota": "Macaulay Culkin contro i ladri: il classico natalizio"},
+    {"ora": "21:07", "canale": "Twentyseven", "titolo": "Bugiardo bugiardo", "anno": 1997, "nota": "Jim Carrey avvocato costretto a dire sempre la verità"}
+  ],
+  "fonti": [
+    "https://www.maridacaterini.it/programmazione-tv/498390-stasera-in-tv-martedi-1-dicembre-2026-programmi-film.html",
+    "https://www.mymovies.it/cinemanews/2026/197661/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-martedi-1-dicembre-2026-orari-e-canali-di-calcio-basket-e-volley",
+    "https://cpop.it/notizie/dove-vedere-inter-genoa-oggi-1-dicembre-2026-orario-canale-e-streaming-della-coppa-italia",
+    "https://cpop.it/notizie/dove-vedere-belve-stasera-1-dicembre-2026-orario-rai-2-e-streaming-con-tony-effe-pellegrini-e-morales",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-martedi-1-dicembre-coppa-italia-finlandia-italia-femminile-e-volley-982507",
+    "https://www.rottentomatoes.com/m/ghostbusters",
+    "https://www.rottentomatoes.com/m/terminator_2_judgment_day",
+    "https://editorial.rottentomatoes.com/guide/essential-sci-fi-movies-of-all-time/",
+    "https://www.rottentomatoes.com/m/civil_war_2024"
+  ]
+}
