@@ -1,0 +1,33 @@
+{
+  "giorno": "2026-12-02",
+  "generato": "2026-12-02T09:00:00+01:00",
+  "titolo": "Mercoledì con Como-Cremonese in chiaro, Arsenal e City in Premier, Chi l'ha visto?",
+  "in_evidenza": [
+    {"ora": "21:00", "canale": "Italia 1", "titolo": "Coppa Italia: Como – Cremonese", "tipo": "partita", "nota": "Ottavi di finale dal Sinigaglia, in chiaro e su Mediaset Infinity"},
+    {"ora": "20:30", "canale": "Sky Sport Calcio", "titolo": "Premier League: Manchester City – Leeds United", "tipo": "partita", "nota": "Diretta Gol Premier League su Sky Sport Uno"},
+    {"ora": "21:15", "canale": "Sky Sport Arena", "titolo": "Premier League: Brentford – Arsenal", "tipo": "partita", "nota": "I Gunners in trasferta a Londra ovest"},
+    {"ora": "21:15", "canale": "Rai 3", "titolo": "Chi l'ha visto?", "tipo": "inchiesta", "nota": "Persone scomparse, misteri irrisolti e indagini"},
+    {"ora": "21:35", "canale": "Rete 4", "titolo": "È sempre Cartabianca", "tipo": "inchiesta", "nota": "Bianca Berlinguer tra attualità, ospiti e confronti"}
+  ],
+  "cult": [
+    {"titolo": "I predatori dell'arca perduta", "anno": 1981, "rt": 94, "nota": "Harrison Ford è Indiana Jones contro i nazisti"},
+    {"titolo": "Gli Incredibili – Una normale famiglia di supereroi", "anno": 2004, "rt": 97, "nota": "Brad Bird e la famiglia Parr: supereroi in pensione forzata"},
+    {"titolo": "Speed", "anno": 1994, "rt": 95, "nota": "Keanu Reeves e Sandra Bullock su un bus-bomba"}
+  ],
+  "film_gratis": [
+    {"ora": "21:13", "canale": "Iris", "titolo": "Le ali della libertà", "anno": 1994, "rt": 89, "nota": "Robbins e Freeman, capolavoro carcerario da Stephen King"},
+    {"ora": "21:10", "canale": "20 Mediaset", "titolo": "Una notte violenta e silenziosa", "anno": 2022, "nota": "Babbo Natale picchiatore contro una banda di sequestratori"},
+    {"ora": "21:20", "canale": "Rai 4", "titolo": "Omen – L'origine del presagio", "anno": 2024, "nota": "Prequel horror: una novizia a Roma scopre un complotto"},
+    {"ora": "21:07", "canale": "Twentyseven", "titolo": "Vi presento i nostri", "anno": 2010, "nota": "De Niro e Stiller, commedia familiare leggera"}
+  ],
+  "fonti": [
+    "https://www.maridacaterini.it/programmazione-tv/498415-stasera-in-tv-2-dicembre-2026-programmi-film.html",
+    "https://www.mymovies.it/cinemanews/2026/197662/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-mercoledi-2-dicembre-2026-orari-e-canali-di-calcio-tennis-e-volley",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-mondiali-di-nuoto-coppa-italia-e-tanta-pallavolo-982659",
+    "https://www.rottentomatoes.com/m/raiders_of_the_lost_ark",
+    "https://www.rottentomatoes.com/m/the_incredibles",
+    "https://www.rottentomatoes.com/m/speed_1994",
+    "https://www.rottentomatoes.com/m/shawshank_redemption"
+  ]
+}
