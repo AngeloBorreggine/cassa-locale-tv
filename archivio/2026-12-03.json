@@ -1,0 +1,35 @@
+{
+  "giorno": "2026-12-03",
+  "generato": "2026-12-03T09:00:00+01:00",
+  "titolo": "Giovedì con Juventus-Sassuolo in chiaro, Tottenham-Fulham, Piazzapulita e la finale di X Factor",
+  "in_evidenza": [
+    {"ora": "21:00", "canale": "Italia 1", "titolo": "Coppa Italia: Juventus – Sassuolo", "tipo": "partita", "nota": "Ottavi di finale in chiaro, anche su Mediaset Infinity"},
+    {"ora": "21:00", "canale": "Sky Sport Calcio", "titolo": "Premier League: Tottenham – Fulham", "tipo": "partita", "nota": "Derby londinese in diretta"},
+    {"ora": "21:15", "canale": "La7", "titolo": "Piazzapulita", "tipo": "inchiesta", "nota": "Corrado Formigli tra inchieste e attualità politica"},
+    {"ora": "21:30", "canale": "Rete 4", "titolo": "Dritto e rovescio", "tipo": "inchiesta", "nota": "Paolo Del Debbio su politica ed economia"},
+    {"ora": "21:00", "canale": "TV8", "titolo": "X Factor 2026 – La finale", "tipo": "show", "nota": "Finale in diretta del talent musicale"}
+  ],
+  "cult": [
+    {"titolo": "L'alba dei morti dementi", "anno": 2004, "rt": 92, "nota": "Edgar Wright e Simon Pegg: zombie, pub e risate"},
+    {"titolo": "A qualcuno piace caldo", "anno": 1959, "rt": 95, "nota": "Billy Wilder, Marilyn, Lemmon e Curtis travestiti in fuga"},
+    {"titolo": "Agente 007 – Missione Goldfinger", "anno": 1964, "rt": 99, "nota": "Sean Connery, l'Aston Martin e il Bond definitivo"}
+  ],
+  "film_gratis": [
+    {"ora": "21:07", "canale": "20 Mediaset", "titolo": "L'uomo d'acciaio", "anno": 2013, "rt": 57, "nota": "Henry Cavill è Superman per Zack Snyder, spettacolo puro"},
+    {"ora": "21:16", "canale": "Iris", "titolo": "The Jackal", "anno": 1997, "rt": 27, "nota": "Bruce Willis killer contro Richard Gere, thriller d'azione"},
+    {"ora": "21:07", "canale": "Twentyseven", "titolo": "Casper", "anno": 1995, "rt": 59, "nota": "Christina Ricci e il fantasmino buono, nostalgia anni '90"},
+    {"ora": "21:10", "canale": "Rai Movie", "titolo": "Ex – Amici come prima!", "anno": 2011, "nota": "Commedia corale di Carlo Vanzina con Brignano e Gassmann"}
+  ],
+  "fonti": [
+    "https://www.maridacaterini.it/programmazione-tv/498488-stasera-in-tv-3-dicembre-2026-programmi-film.html",
+    "https://www.mymovies.it/cinemanews/2026/197663/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-giovedi-3-dicembre-2026-orari-e-canali-di-calcio-tennis-e-basket",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-giovedi-3-dicembre-coppa-italia-volley-e-sci-alpino-982789",
+    "https://www.rottentomatoes.com/m/shaun_of_the_dead",
+    "https://www.rottentomatoes.com/m/some_like_it_hot",
+    "https://www.rottentomatoes.com/m/goldfinger",
+    "https://www.rottentomatoes.com/m/superman_man_of_steel",
+    "https://www.rottentomatoes.com/m/jackal",
+    "https://www.rottentomatoes.com/m/casper"
+  ]
+}
