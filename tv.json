@@ -1,35 +1,36 @@
 {
-  "giorno": "2026-12-03",
-  "generato": "2026-12-03T09:00:00+01:00",
-  "titolo": "Giovedì con Juventus-Sassuolo in chiaro, Tottenham-Fulham, Piazzapulita e la finale di X Factor",
+  "giorno": "2026-12-04",
+  "generato": "2026-12-04T09:00:00+01:00",
+  "titolo": "Venerdì con Bologna-Roma su DAZN, Bayern in Bundesliga, Quarto Grado e Propaganda Live",
   "in_evidenza": [
-    {"ora": "21:00", "canale": "Italia 1", "titolo": "Coppa Italia: Juventus – Sassuolo", "tipo": "partita", "nota": "Ottavi di finale in chiaro, anche su Mediaset Infinity"},
-    {"ora": "21:00", "canale": "Sky Sport Calcio", "titolo": "Premier League: Tottenham – Fulham", "tipo": "partita", "nota": "Derby londinese in diretta"},
-    {"ora": "21:15", "canale": "La7", "titolo": "Piazzapulita", "tipo": "inchiesta", "nota": "Corrado Formigli tra inchieste e attualità politica"},
-    {"ora": "21:30", "canale": "Rete 4", "titolo": "Dritto e rovescio", "tipo": "inchiesta", "nota": "Paolo Del Debbio su politica ed economia"},
-    {"ora": "21:00", "canale": "TV8", "titolo": "X Factor 2026 – La finale", "tipo": "show", "nota": "Finale in diretta del talent musicale"}
+    {"ora": "20:45", "canale": "DAZN", "titolo": "Serie A: Bologna – Roma", "tipo": "partita", "nota": "Anticipo della 14ª giornata al Dall'Ara"},
+    {"ora": "20:30", "canale": "Sky Sport Calcio", "titolo": "Bundesliga: Bayern Monaco – Paderborn", "tipo": "partita", "nota": "Anticipo di Bundesliga all'Allianz Arena, anche su NOW"},
+    {"ora": "20:30", "canale": "DAZN", "titolo": "Serie B: Pisa – Sampdoria", "tipo": "partita", "nota": "Anticipo del venerdì di Serie B"},
+    {"ora": "21:32", "canale": "Rete 4", "titolo": "Quarto Grado", "tipo": "inchiesta", "nota": "Nuzzi e Viero sui casi di cronaca nera"},
+    {"ora": "21:15", "canale": "La7", "titolo": "Propaganda Live", "tipo": "show", "nota": "Diego Bianchi tra reportage, satira e ospiti"}
   ],
   "cult": [
-    {"titolo": "L'alba dei morti dementi", "anno": 2004, "rt": 92, "nota": "Edgar Wright e Simon Pegg: zombie, pub e risate"},
-    {"titolo": "A qualcuno piace caldo", "anno": 1959, "rt": 95, "nota": "Billy Wilder, Marilyn, Lemmon e Curtis travestiti in fuga"},
-    {"titolo": "Agente 007 – Missione Goldfinger", "anno": 1964, "rt": 99, "nota": "Sean Connery, l'Aston Martin e il Bond definitivo"}
+    {"titolo": "Hot Fuzz", "anno": 2007, "rt": 91, "nota": "Edgar Wright e Simon Pegg, poliziotti in un paesino inglese"},
+    {"titolo": "Mission: Impossible – Fallout", "anno": 2018, "rt": 98, "nota": "Tom Cruise al massimo: inseguimenti e acrobazie da urlo"},
+    {"titolo": "Il buono, il brutto, il cattivo", "anno": 1966, "rt": 99, "nota": "Sergio Leone, Eastwood e Morricone: il western definitivo"}
   ],
   "film_gratis": [
-    {"ora": "21:07", "canale": "20 Mediaset", "titolo": "L'uomo d'acciaio", "anno": 2013, "rt": 57, "nota": "Henry Cavill è Superman per Zack Snyder, spettacolo puro"},
-    {"ora": "21:16", "canale": "Iris", "titolo": "The Jackal", "anno": 1997, "rt": 27, "nota": "Bruce Willis killer contro Richard Gere, thriller d'azione"},
-    {"ora": "21:07", "canale": "Twentyseven", "titolo": "Casper", "anno": 1995, "rt": 59, "nota": "Christina Ricci e il fantasmino buono, nostalgia anni '90"},
-    {"ora": "21:10", "canale": "Rai Movie", "titolo": "Ex – Amici come prima!", "anno": 2011, "nota": "Commedia corale di Carlo Vanzina con Brignano e Gassmann"}
+    {"ora": "21:15", "canale": "La7 Cinema", "titolo": "I soliti sospetti", "anno": 1995, "rt": 86, "nota": "Thriller cult con Kevin Spacey e finale indimenticabile"},
+    {"ora": "21:09", "canale": "20 Mediaset", "titolo": "The Bourne Supremacy", "anno": 2004, "rt": 81, "nota": "Matt Damon braccato in Europa, azione secca e serrata"},
+    {"ora": "21:23", "canale": "Italia 1", "titolo": "Harry Potter e l'Ordine della Fenice", "anno": 2007, "rt": 78, "nota": "Quinto capitolo: Voldemort torna, arriva la Umbridge"},
+    {"ora": "21:40", "canale": "TV8", "titolo": "Jumanji", "anno": 1995, "nota": "Robin Williams e il gioco da tavolo più pericoloso"}
   ],
   "fonti": [
-    "https://www.maridacaterini.it/programmazione-tv/498488-stasera-in-tv-3-dicembre-2026-programmi-film.html",
-    "https://www.mymovies.it/cinemanews/2026/197663/",
-    "https://cpop.it/notizie/sport-in-tv-oggi-giovedi-3-dicembre-2026-orari-e-canali-di-calcio-tennis-e-basket",
-    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-giovedi-3-dicembre-coppa-italia-volley-e-sci-alpino-982789",
-    "https://www.rottentomatoes.com/m/shaun_of_the_dead",
-    "https://www.rottentomatoes.com/m/some_like_it_hot",
-    "https://www.rottentomatoes.com/m/goldfinger",
-    "https://www.rottentomatoes.com/m/superman_man_of_steel",
-    "https://www.rottentomatoes.com/m/jackal",
-    "https://www.rottentomatoes.com/m/casper"
+    "https://www.maridacaterini.it/programmazione-tv/498561-stasera-in-tv-4-dicembre-2026-zecchino-doro-film.html",
+    "https://www.dituttounpop.it/guida-tv-venerdi-4-dicembre-2026-cosa-vedere-stasera-in-tv/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-venerdi-4-dicembre-2026-orari-e-canali-di-calcio-tennis-e-motori",
+    "https://cpop.it/notizie/dove-vedere-bayern-monaco-paderborn-oggi-4-dicembre-2026-orario-tv-e-streaming",
+    "https://www.virgilio.it/sport/serie-a-le-partite-di-oggi-dove-vedere-bologna-roma-orari-e-programma-982880",
+    "https://www.rottentomatoes.com/m/hot_fuzz",
+    "https://www.rottentomatoes.com/m/mission_impossible_fallout",
+    "https://www.rottentomatoes.com/m/the_good_the_bad_and_the_ugly",
+    "https://www.rottentomatoes.com/m/usual_suspects",
+    "https://www.rottentomatoes.com/m/bourne_supremacy",
+    "https://www.rottentomatoes.com/m/harry_potter_and_the_order_of_the_phoenix"
   ]
 }
