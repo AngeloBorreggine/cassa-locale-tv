@@ -5,9 +5,9 @@
   "in_evidenza": [
     {"ora": "20:45", "canale": "Sky Sport Calcio / DAZN", "titolo": "Serie A: Napoli – Lecce", "tipo": "partita", "nota": "Anticipo serale del sabato al Maradona, anche su NOW"},
     {"ora": "21:15", "canale": "Rai 2", "titolo": "Italia – Finlandia (femminile)", "tipo": "partita", "nota": "Ritorno playoff Mondiali 2027 a Taranto, andata 1-0 Italia"},
-    {"ora": "21:00", "canale": "Sky Sport Uno", "titolo": "Premier League: Brentford – Manchester City", "tipo": "partita", "nota": "Il City di Guardiola ospite a Brentford"},
+    {"ora": "21:00", "canale": "Sky Sport Uno", "titolo": "Premier League: Brentford – Manchester City", "tipo": "partita", "nota": "Sfida di Premier League al Gtech Community Stadium"},
     {"ora": "21:00", "canale": "DAZN", "titolo": "Liga: Barcellona – Celta Vigo", "tipo": "partita", "nota": "15ª giornata al Camp Nou"},
-    {"ora": "21:30", "canale": "Rai 1", "titolo": "Ballando con le Stelle", "tipo": "show", "nota": "Milly Carlucci e il dance show del sabato sera"}
+    {"ora": "21:30", "canale": "Rai 1", "titolo": "Ballando con le Stelle", "tipo": "show", "nota": "Il dance show del sabato sera di Rai 1"}
   ],
   "cult": [
     {"titolo": "Spider-Man: Un nuovo universo", "anno": 2018, "rt": 97, "nota": "Miles Morales e gli Spider-Man di altre dimensioni, animazione rivoluzionaria"},
