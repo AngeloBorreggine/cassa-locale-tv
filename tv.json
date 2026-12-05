@@ -1,36 +1,38 @@
 {
-  "giorno": "2026-12-04",
-  "generato": "2026-12-04T09:00:00+01:00",
-  "titolo": "Venerdì con Bologna-Roma su DAZN, Bayern in Bundesliga, Quarto Grado e Propaganda Live",
+  "giorno": "2026-12-05",
+  "generato": "2026-12-05T09:00:00+01:00",
+  "titolo": "Sabato con Napoli-Lecce, Italdonne-Finlandia su Rai 2, Brentford-City e Ballando",
   "in_evidenza": [
-    {"ora": "20:45", "canale": "DAZN", "titolo": "Serie A: Bologna – Roma", "tipo": "partita", "nota": "Anticipo della 14ª giornata al Dall'Ara"},
-    {"ora": "20:30", "canale": "Sky Sport Calcio", "titolo": "Bundesliga: Bayern Monaco – Paderborn", "tipo": "partita", "nota": "Anticipo di Bundesliga all'Allianz Arena, anche su NOW"},
-    {"ora": "20:30", "canale": "DAZN", "titolo": "Serie B: Pisa – Sampdoria", "tipo": "partita", "nota": "Anticipo del venerdì di Serie B"},
-    {"ora": "21:32", "canale": "Rete 4", "titolo": "Quarto Grado", "tipo": "inchiesta", "nota": "Nuzzi e Viero sui casi di cronaca nera"},
-    {"ora": "21:15", "canale": "La7", "titolo": "Propaganda Live", "tipo": "show", "nota": "Diego Bianchi tra reportage, satira e ospiti"}
+    {"ora": "20:45", "canale": "Sky Sport Calcio / DAZN", "titolo": "Serie A: Napoli – Lecce", "tipo": "partita", "nota": "Anticipo serale del sabato al Maradona, anche su NOW"},
+    {"ora": "21:15", "canale": "Rai 2", "titolo": "Italia – Finlandia (femminile)", "tipo": "partita", "nota": "Ritorno playoff Mondiali 2027 a Taranto, andata 1-0 Italia"},
+    {"ora": "21:00", "canale": "Sky Sport Uno", "titolo": "Premier League: Brentford – Manchester City", "tipo": "partita", "nota": "Il City di Guardiola ospite a Brentford"},
+    {"ora": "21:00", "canale": "DAZN", "titolo": "Liga: Barcellona – Celta Vigo", "tipo": "partita", "nota": "15ª giornata al Camp Nou"},
+    {"ora": "21:30", "canale": "Rai 1", "titolo": "Ballando con le Stelle", "tipo": "show", "nota": "Milly Carlucci e il dance show del sabato sera"}
   ],
   "cult": [
-    {"titolo": "Hot Fuzz", "anno": 2007, "rt": 91, "nota": "Edgar Wright e Simon Pegg, poliziotti in un paesino inglese"},
-    {"titolo": "Mission: Impossible – Fallout", "anno": 2018, "rt": 98, "nota": "Tom Cruise al massimo: inseguimenti e acrobazie da urlo"},
-    {"titolo": "Il buono, il brutto, il cattivo", "anno": 1966, "rt": 99, "nota": "Sergio Leone, Eastwood e Morricone: il western definitivo"}
+    {"titolo": "Spider-Man: Un nuovo universo", "anno": 2018, "rt": 97, "nota": "Miles Morales e gli Spider-Man di altre dimensioni, animazione rivoluzionaria"},
+    {"titolo": "Porco Rosso", "anno": 1992, "rt": 96, "nota": "Miyazaki: pilota-maiale e idrovolanti sull'Adriatico anni Venti"},
+    {"titolo": "La grande fuga", "anno": 1963, "rt": 94, "nota": "Steve McQueen in moto: evasione di massa da un lager"}
   ],
   "film_gratis": [
-    {"ora": "21:15", "canale": "La7 Cinema", "titolo": "I soliti sospetti", "anno": 1995, "rt": 86, "nota": "Thriller cult con Kevin Spacey e finale indimenticabile"},
-    {"ora": "21:09", "canale": "20 Mediaset", "titolo": "The Bourne Supremacy", "anno": 2004, "rt": 81, "nota": "Matt Damon braccato in Europa, azione secca e serrata"},
-    {"ora": "21:23", "canale": "Italia 1", "titolo": "Harry Potter e l'Ordine della Fenice", "anno": 2007, "rt": 78, "nota": "Quinto capitolo: Voldemort torna, arriva la Umbridge"},
-    {"ora": "21:40", "canale": "TV8", "titolo": "Jumanji", "anno": 1995, "nota": "Robin Williams e il gioco da tavolo più pericoloso"}
+    {"ora": "21:10", "canale": "Rai Movie", "titolo": "La sottile linea rossa", "anno": 1998, "rt": 82, "nota": "Malick a Guadalcanal: guerra poetica con cast stellare"},
+    {"ora": "21:15", "canale": "La7 Cinema", "titolo": "Rocky II", "anno": 1979, "rt": 70, "nota": "Rivincita con Apollo Creed, Stallone sempre trascinante"},
+    {"ora": "21:20", "canale": "Cielo", "titolo": "Men in Black 3", "anno": 2012, "rt": 67, "nota": "Will Smith torna nel 1969, divertimento leggero"},
+    {"ora": "21:32", "canale": "Rete 4", "titolo": "Red 2", "anno": 2013, "nota": "Bruce Willis e pensionati della CIA, azione e risate"}
   ],
   "fonti": [
-    "https://www.maridacaterini.it/programmazione-tv/498561-stasera-in-tv-4-dicembre-2026-zecchino-doro-film.html",
-    "https://www.dituttounpop.it/guida-tv-venerdi-4-dicembre-2026-cosa-vedere-stasera-in-tv/",
-    "https://cpop.it/notizie/sport-in-tv-oggi-venerdi-4-dicembre-2026-orari-e-canali-di-calcio-tennis-e-motori",
-    "https://cpop.it/notizie/dove-vedere-bayern-monaco-paderborn-oggi-4-dicembre-2026-orario-tv-e-streaming",
-    "https://www.virgilio.it/sport/serie-a-le-partite-di-oggi-dove-vedere-bologna-roma-orari-e-programma-982880",
-    "https://www.rottentomatoes.com/m/hot_fuzz",
-    "https://www.rottentomatoes.com/m/mission_impossible_fallout",
-    "https://www.rottentomatoes.com/m/the_good_the_bad_and_the_ugly",
-    "https://www.rottentomatoes.com/m/usual_suspects",
-    "https://www.rottentomatoes.com/m/bourne_supremacy",
-    "https://www.rottentomatoes.com/m/harry_potter_and_the_order_of_the_phoenix"
+    "https://www.maridacaterini.it/programmazione-tv/498648-stasera-in-tv-5-dicembre-2026-programmi-film.html",
+    "https://www.dituttounpop.it/guida-tv-sabato-5-dicembre-2026-cosa-vedere-stasera-in-tv/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-sabato-5-dicembre-2026-orari-e-canali-di-calcio-motori-e-basket",
+    "https://cpop.it/notizie/dove-vedere-napoli-lecce-oggi-5-dicembre-orario-canale-tv-e-streaming",
+    "https://cpop.it/notizie/dove-vedere-italia-finlandia-femminile-oggi-orario-tv-e-streaming-del-ritorno-playoff-mondiali-2027",
+    "https://cpop.it/notizie/dove-vedere-barcellona-celta-vigo-stasera-5-dicembre-2026-orario-tv-e-streaming",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-sabato-5-dicembre-serie-a-b-c-super-g-maschile-e-italdonne-finlandia-983090",
+    "https://www.rottentomatoes.com/m/spider_man_into_the_spider_verse",
+    "https://www.rottentomatoes.com/m/porco_rosso",
+    "https://www.rottentomatoes.com/m/the_great_escape",
+    "https://www.rottentomatoes.com/m/1084146-thin_red_line",
+    "https://www.rottentomatoes.com/m/rocky_ii",
+    "https://www.rottentomatoes.com/m/men_in_black_iii"
   ]
 }
