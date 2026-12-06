@@ -1,38 +1,36 @@
 {
-  "giorno": "2026-12-05",
-  "generato": "2026-12-05T09:00:00+01:00",
-  "titolo": "Sabato con Napoli-Lecce, Italdonne-Finlandia su Rai 2, Brentford-City e Ballando",
+  "giorno": "2026-12-06",
+  "generato": "2026-12-06T09:00:00+01:00",
+  "titolo": "Domenica con Milan-Parma su DAZN, Atlético-Betis, Report e Le Iene",
   "in_evidenza": [
-    {"ora": "20:45", "canale": "Sky Sport Calcio / DAZN", "titolo": "Serie A: Napoli – Lecce", "tipo": "partita", "nota": "Anticipo serale del sabato al Maradona, anche su NOW"},
-    {"ora": "21:15", "canale": "Rai 2", "titolo": "Italia – Finlandia (femminile)", "tipo": "partita", "nota": "Ritorno playoff Mondiali 2027 a Taranto, andata 1-0 Italia"},
-    {"ora": "21:00", "canale": "Sky Sport Uno", "titolo": "Premier League: Brentford – Manchester City", "tipo": "partita", "nota": "Sfida di Premier League al Gtech Community Stadium"},
-    {"ora": "21:00", "canale": "DAZN", "titolo": "Liga: Barcellona – Celta Vigo", "tipo": "partita", "nota": "15ª giornata al Camp Nou"},
-    {"ora": "21:30", "canale": "Rai 1", "titolo": "Ballando con le Stelle", "tipo": "show", "nota": "Il dance show del sabato sera di Rai 1"}
+    {"ora": "20:45", "canale": "DAZN", "titolo": "Serie A: Milan – Parma", "tipo": "partita", "nota": "Posticipo domenicale a San Siro, solo su DAZN"},
+    {"ora": "21:00", "canale": "DAZN", "titolo": "Liga: Atlético Madrid – Betis", "tipo": "partita", "nota": "Sfida serale della Liga spagnola"},
+    {"ora": "21:00", "canale": "Rai 3", "titolo": "Report", "tipo": "inchiesta", "nota": "Le inchieste di Sigfrido Ranucci"},
+    {"ora": "21:13", "canale": "Italia 1", "titolo": "Le Iene presentano: Il Verdetto", "tipo": "inchiesta", "nota": "Speciale d'inchiesta firmato Le Iene"},
+    {"ora": "20:00", "canale": "Nove", "titolo": "Che tempo che fa", "tipo": "show", "nota": "Fabio Fazio e i suoi ospiti della domenica"}
   ],
   "cult": [
-    {"titolo": "Spider-Man: Un nuovo universo", "anno": 2018, "rt": 97, "nota": "Miles Morales e gli Spider-Man di altre dimensioni, animazione rivoluzionaria"},
-    {"titolo": "Porco Rosso", "anno": 1992, "rt": 96, "nota": "Miyazaki: pilota-maiale e idrovolanti sull'Adriatico anni Venti"},
-    {"titolo": "La grande fuga", "anno": 1963, "rt": 94, "nota": "Steve McQueen in moto: evasione di massa da un lager"}
+    {"titolo": "Paddington 2", "anno": 2017, "rt": 99, "nota": "L'orsetto incastrato in prigione, Hugh Grant cattivo irresistibile"},
+    {"titolo": "Top Gun: Maverick", "anno": 2022, "rt": 96, "nota": "Tom Cruise torna in cabina: spettacolo aereo da brividi"},
+    {"titolo": "Coco", "anno": 2017, "rt": 97, "nota": "Pixar nel Día de Muertos messicano, musica ed emozioni"}
   ],
   "film_gratis": [
-    {"ora": "21:10", "canale": "Rai Movie", "titolo": "La sottile linea rossa", "anno": 1998, "rt": 82, "nota": "Malick a Guadalcanal: guerra poetica con cast stellare"},
-    {"ora": "21:15", "canale": "La7 Cinema", "titolo": "Rocky II", "anno": 1979, "rt": 70, "nota": "Rivincita con Apollo Creed, Stallone sempre trascinante"},
-    {"ora": "21:20", "canale": "Cielo", "titolo": "Men in Black 3", "anno": 2012, "rt": 67, "nota": "Will Smith torna nel 1969, divertimento leggero"},
-    {"ora": "21:32", "canale": "Rete 4", "titolo": "Red 2", "anno": 2013, "nota": "Bruce Willis e pensionati della CIA, azione e risate"}
+    {"ora": "21:14", "canale": "Iris", "titolo": "Training Day", "anno": 2001, "rt": 74, "nota": "Denzel Washington da Oscar, poliziotto corrotto a Los Angeles"},
+    {"ora": "21:13", "canale": "20", "titolo": "The Plane", "anno": 2023, "rt": 79, "nota": "Gerard Butler pilota in fuga dai ribelli, action solido"},
+    {"ora": "21:10", "canale": "Rai Movie", "titolo": "La furia di un uomo – Wrath of Man", "anno": 2021, "nota": "Ritchie e Statham: vendetta tra furgoni portavalori"},
+    {"ora": "21:15", "canale": "La7 Cinema", "titolo": "Kalifornia", "anno": 1993, "rt": 59, "nota": "Brad Pitt serial killer in viaggio, thriller cupo"}
   ],
   "fonti": [
-    "https://www.maridacaterini.it/programmazione-tv/498648-stasera-in-tv-5-dicembre-2026-programmi-film.html",
-    "https://www.dituttounpop.it/guida-tv-sabato-5-dicembre-2026-cosa-vedere-stasera-in-tv/",
-    "https://cpop.it/notizie/sport-in-tv-oggi-sabato-5-dicembre-2026-orari-e-canali-di-calcio-motori-e-basket",
-    "https://cpop.it/notizie/dove-vedere-napoli-lecce-oggi-5-dicembre-orario-canale-tv-e-streaming",
-    "https://cpop.it/notizie/dove-vedere-italia-finlandia-femminile-oggi-orario-tv-e-streaming-del-ritorno-playoff-mondiali-2027",
-    "https://cpop.it/notizie/dove-vedere-barcellona-celta-vigo-stasera-5-dicembre-2026-orario-tv-e-streaming",
-    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-sabato-5-dicembre-serie-a-b-c-super-g-maschile-e-italdonne-finlandia-983090",
-    "https://www.rottentomatoes.com/m/spider_man_into_the_spider_verse",
-    "https://www.rottentomatoes.com/m/porco_rosso",
-    "https://www.rottentomatoes.com/m/the_great_escape",
-    "https://www.rottentomatoes.com/m/1084146-thin_red_line",
-    "https://www.rottentomatoes.com/m/rocky_ii",
-    "https://www.rottentomatoes.com/m/men_in_black_iii"
+    "https://www.maridacaterini.it/programmazione-tv/498709-stasera-in-tv-6-dicembre-2026-programmi-film.html",
+    "https://www.dituttounpop.it/guida-tv-domenica-6-dicembre-2026-cosa-vedere-stasera-in-tv/",
+    "https://cpop.it/notizie/guida-tv-domenica-6-dicembre-2026-cosa-vedere-stasera-in-tv",
+    "https://cpop.it/notizie/sport-in-tv-oggi-domenica-6-dicembre-2026-orari-e-canali-di-calcio-motori-e-volley",
+    "https://cpop.it/notizie/dove-vedere-milan-parma-oggi-6-dicembre-2026-orario-tv-e-streaming",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-domenica-6-dicembre-serie-a-f1-atletica-leggera-sci-alpino-983211",
+    "https://www.rottentomatoes.com/m/paddington_2",
+    "https://editorial.rottentomatoes.com/guide/best-movies-21st-century/",
+    "https://www.rottentomatoes.com/m/training_day",
+    "https://www.rottentomatoes.com/m/plane",
+    "https://www.rottentomatoes.com/m/kalifornia"
   ]
 }

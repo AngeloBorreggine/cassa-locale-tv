@@ -1,0 +1,36 @@
+{
+  "giorno": "2026-12-06",
+  "generato": "2026-12-06T09:00:00+01:00",
+  "titolo": "Domenica con Milan-Parma su DAZN, Atlético-Betis, Report e Le Iene",
+  "in_evidenza": [
+    {"ora": "20:45", "canale": "DAZN", "titolo": "Serie A: Milan – Parma", "tipo": "partita", "nota": "Posticipo domenicale a San Siro, solo su DAZN"},
+    {"ora": "21:00", "canale": "DAZN", "titolo": "Liga: Atlético Madrid – Betis", "tipo": "partita", "nota": "Sfida serale della Liga spagnola"},
+    {"ora": "21:00", "canale": "Rai 3", "titolo": "Report", "tipo": "inchiesta", "nota": "Le inchieste di Sigfrido Ranucci"},
+    {"ora": "21:13", "canale": "Italia 1", "titolo": "Le Iene presentano: Il Verdetto", "tipo": "inchiesta", "nota": "Speciale d'inchiesta firmato Le Iene"},
+    {"ora": "20:00", "canale": "Nove", "titolo": "Che tempo che fa", "tipo": "show", "nota": "Fabio Fazio e i suoi ospiti della domenica"}
+  ],
+  "cult": [
+    {"titolo": "Paddington 2", "anno": 2017, "rt": 99, "nota": "L'orsetto incastrato in prigione, Hugh Grant cattivo irresistibile"},
+    {"titolo": "Top Gun: Maverick", "anno": 2022, "rt": 96, "nota": "Tom Cruise torna in cabina: spettacolo aereo da brividi"},
+    {"titolo": "Coco", "anno": 2017, "rt": 97, "nota": "Pixar nel Día de Muertos messicano, musica ed emozioni"}
+  ],
+  "film_gratis": [
+    {"ora": "21:14", "canale": "Iris", "titolo": "Training Day", "anno": 2001, "rt": 74, "nota": "Denzel Washington da Oscar, poliziotto corrotto a Los Angeles"},
+    {"ora": "21:13", "canale": "20", "titolo": "The Plane", "anno": 2023, "rt": 79, "nota": "Gerard Butler pilota in fuga dai ribelli, action solido"},
+    {"ora": "21:10", "canale": "Rai Movie", "titolo": "La furia di un uomo – Wrath of Man", "anno": 2021, "nota": "Ritchie e Statham: vendetta tra furgoni portavalori"},
+    {"ora": "21:15", "canale": "La7 Cinema", "titolo": "Kalifornia", "anno": 1993, "rt": 59, "nota": "Brad Pitt serial killer in viaggio, thriller cupo"}
+  ],
+  "fonti": [
+    "https://www.maridacaterini.it/programmazione-tv/498709-stasera-in-tv-6-dicembre-2026-programmi-film.html",
+    "https://www.dituttounpop.it/guida-tv-domenica-6-dicembre-2026-cosa-vedere-stasera-in-tv/",
+    "https://cpop.it/notizie/guida-tv-domenica-6-dicembre-2026-cosa-vedere-stasera-in-tv",
+    "https://cpop.it/notizie/sport-in-tv-oggi-domenica-6-dicembre-2026-orari-e-canali-di-calcio-motori-e-volley",
+    "https://cpop.it/notizie/dove-vedere-milan-parma-oggi-6-dicembre-2026-orario-tv-e-streaming",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-domenica-6-dicembre-serie-a-f1-atletica-leggera-sci-alpino-983211",
+    "https://www.rottentomatoes.com/m/paddington_2",
+    "https://editorial.rottentomatoes.com/guide/best-movies-21st-century/",
+    "https://www.rottentomatoes.com/m/training_day",
+    "https://www.rottentomatoes.com/m/plane",
+    "https://www.rottentomatoes.com/m/kalifornia"
+  ]
+}
