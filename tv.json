@@ -1,36 +1,34 @@
 {
-  "giorno": "2026-12-06",
-  "generato": "2026-12-06T09:00:00+01:00",
-  "titolo": "Domenica con Milan-Parma su DAZN, Atlético-Betis, Report e Le Iene",
+  "giorno": "2026-12-07",
+  "generato": "2026-12-07T09:00:00+01:00",
+  "titolo": "Lunedì con Fiorentina-Cagliari, il Monopoli in Serie C, Giletti e Porro",
   "in_evidenza": [
-    {"ora": "20:45", "canale": "DAZN", "titolo": "Serie A: Milan – Parma", "tipo": "partita", "nota": "Posticipo domenicale a San Siro, solo su DAZN"},
-    {"ora": "21:00", "canale": "DAZN", "titolo": "Liga: Atlético Madrid – Betis", "tipo": "partita", "nota": "Sfida serale della Liga spagnola"},
-    {"ora": "21:00", "canale": "Rai 3", "titolo": "Report", "tipo": "inchiesta", "nota": "Le inchieste di Sigfrido Ranucci"},
-    {"ora": "21:13", "canale": "Italia 1", "titolo": "Le Iene presentano: Il Verdetto", "tipo": "inchiesta", "nota": "Speciale d'inchiesta firmato Le Iene"},
-    {"ora": "20:00", "canale": "Nove", "titolo": "Che tempo che fa", "tipo": "show", "nota": "Fabio Fazio e i suoi ospiti della domenica"}
+    {"ora": "20:45", "canale": "Sky Sport Calcio / DAZN", "titolo": "Serie A: Fiorentina – Cagliari", "tipo": "partita", "nota": "Posticipo del lunedì al Franchi, anche su NOW"},
+    {"ora": "20:30", "canale": "Sky Sport Uno", "titolo": "Serie C: Monopoli – Giugliano", "tipo": "partita", "nota": "Derby di casa nostra: il Monopoli in notturna"},
+    {"ora": "21:15", "canale": "Rai 3", "titolo": "Lo Stato delle Cose", "tipo": "inchiesta", "nota": "Massimo Giletti tra inchieste e attualità"},
+    {"ora": "21:30", "canale": "Rete 4", "titolo": "Quarta Repubblica", "tipo": "inchiesta", "nota": "Nicola Porro e il confronto politico del lunedì"},
+    {"ora": "21:40", "canale": "TV8", "titolo": "GialappaShow", "tipo": "show", "nota": "Gialappa's, Mago Forest e Serena Brancale, puntata inedita"}
   ],
   "cult": [
-    {"titolo": "Paddington 2", "anno": 2017, "rt": 99, "nota": "L'orsetto incastrato in prigione, Hugh Grant cattivo irresistibile"},
-    {"titolo": "Top Gun: Maverick", "anno": 2022, "rt": 96, "nota": "Tom Cruise torna in cabina: spettacolo aereo da brividi"},
-    {"titolo": "Coco", "anno": 2017, "rt": 97, "nota": "Pixar nel Día de Muertos messicano, musica ed emozioni"}
+    {"titolo": "Aliens – Scontro finale", "anno": 1986, "rt": 93, "nota": "Cameron trasforma l'incubo di Ripley in action da manuale"},
+    {"titolo": "Ratatouille", "anno": 2007, "rt": 96, "nota": "Un topo chef a Parigi, Pixar al suo meglio"},
+    {"titolo": "Dragon Trainer", "anno": 2010, "rt": 99, "nota": "Un vichingo e il suo drago: voli mozzafiato"}
   ],
   "film_gratis": [
-    {"ora": "21:14", "canale": "Iris", "titolo": "Training Day", "anno": 2001, "rt": 74, "nota": "Denzel Washington da Oscar, poliziotto corrotto a Los Angeles"},
-    {"ora": "21:13", "canale": "20", "titolo": "The Plane", "anno": 2023, "rt": 79, "nota": "Gerard Butler pilota in fuga dai ribelli, action solido"},
-    {"ora": "21:10", "canale": "Rai Movie", "titolo": "La furia di un uomo – Wrath of Man", "anno": 2021, "nota": "Ritchie e Statham: vendetta tra furgoni portavalori"},
-    {"ora": "21:15", "canale": "La7 Cinema", "titolo": "Kalifornia", "anno": 1993, "rt": 59, "nota": "Brad Pitt serial killer in viaggio, thriller cupo"}
+    {"ora": "21:15", "canale": "La7 Cinema", "titolo": "Gattaca – La porta dell'universo", "anno": 1997, "nota": "Fantascienza elegante con Ethan Hawke e Uma Thurman"},
+    {"ora": "21:15", "canale": "Iris", "titolo": "Attacco a Mumbai – Una vera storia di coraggio", "anno": 2018, "nota": "Thriller teso sull'assalto al Taj Mahal Palace"},
+    {"ora": "21:30", "canale": "Rai 1", "titolo": "Maria", "anno": 2024, "nota": "Prima tv: Angelina Jolie è Maria Callas, regia Larraín"},
+    {"ora": "21:20", "canale": "Cielo", "titolo": "Sette anni in Tibet", "anno": 1997, "rt": 56, "nota": "Brad Pitt alpinista tra l'Himalaya e il Dalai Lama"}
   ],
   "fonti": [
-    "https://www.maridacaterini.it/programmazione-tv/498709-stasera-in-tv-6-dicembre-2026-programmi-film.html",
-    "https://www.dituttounpop.it/guida-tv-domenica-6-dicembre-2026-cosa-vedere-stasera-in-tv/",
-    "https://cpop.it/notizie/guida-tv-domenica-6-dicembre-2026-cosa-vedere-stasera-in-tv",
-    "https://cpop.it/notizie/sport-in-tv-oggi-domenica-6-dicembre-2026-orari-e-canali-di-calcio-motori-e-volley",
-    "https://cpop.it/notizie/dove-vedere-milan-parma-oggi-6-dicembre-2026-orario-tv-e-streaming",
-    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-domenica-6-dicembre-serie-a-f1-atletica-leggera-sci-alpino-983211",
-    "https://www.rottentomatoes.com/m/paddington_2",
-    "https://editorial.rottentomatoes.com/guide/best-movies-21st-century/",
-    "https://www.rottentomatoes.com/m/training_day",
-    "https://www.rottentomatoes.com/m/plane",
-    "https://www.rottentomatoes.com/m/kalifornia"
+    "https://www.maridacaterini.it/programmazione-tv/498784-stasera-in-tv-7-dicembre-2026-programmi-film.html",
+    "https://www.dituttounpop.it/guida-tv-lunedi-7-dicembre-2026-cosa-vedere-stasera-in-tv/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-lunedi-7-dicembre-2026-orari-e-canali-di-calcio-basket-e-volley",
+    "https://cpop.it/notizie/dove-vedere-fiorentina-cagliari-oggi-7-dicembre-2026-orario-canali-tv-e-streaming",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-lunedi-7-dicembre-posticipi-serie-a-serie-c-primavera-e-basket-femminile-983350",
+    "https://www.rottentomatoes.com/m/ratatouille",
+    "https://editorial.rottentomatoes.com/guide/best-1986-movies-ranked-by-tomatometer/",
+    "https://editorial.rottentomatoes.com/guide/all-dreamworks-animation-movies-ranked/",
+    "https://www.rottentomatoes.com/m/1079716-seven_years_in_tibet"
   ]
 }

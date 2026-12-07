@@ -1,0 +1,34 @@
+{
+  "giorno": "2026-12-07",
+  "generato": "2026-12-07T09:00:00+01:00",
+  "titolo": "Lunedì con Fiorentina-Cagliari, il Monopoli in Serie C, Giletti e Porro",
+  "in_evidenza": [
+    {"ora": "20:45", "canale": "Sky Sport Calcio / DAZN", "titolo": "Serie A: Fiorentina – Cagliari", "tipo": "partita", "nota": "Posticipo del lunedì al Franchi, anche su NOW"},
+    {"ora": "20:30", "canale": "Sky Sport Uno", "titolo": "Serie C: Monopoli – Giugliano", "tipo": "partita", "nota": "Derby di casa nostra: il Monopoli in notturna"},
+    {"ora": "21:15", "canale": "Rai 3", "titolo": "Lo Stato delle Cose", "tipo": "inchiesta", "nota": "Massimo Giletti tra inchieste e attualità"},
+    {"ora": "21:30", "canale": "Rete 4", "titolo": "Quarta Repubblica", "tipo": "inchiesta", "nota": "Nicola Porro e il confronto politico del lunedì"},
+    {"ora": "21:40", "canale": "TV8", "titolo": "GialappaShow", "tipo": "show", "nota": "Gialappa's, Mago Forest e Serena Brancale, puntata inedita"}
+  ],
+  "cult": [
+    {"titolo": "Aliens – Scontro finale", "anno": 1986, "rt": 93, "nota": "Cameron trasforma l'incubo di Ripley in action da manuale"},
+    {"titolo": "Ratatouille", "anno": 2007, "rt": 96, "nota": "Un topo chef a Parigi, Pixar al suo meglio"},
+    {"titolo": "Dragon Trainer", "anno": 2010, "rt": 99, "nota": "Un vichingo e il suo drago: voli mozzafiato"}
+  ],
+  "film_gratis": [
+    {"ora": "21:15", "canale": "La7 Cinema", "titolo": "Gattaca – La porta dell'universo", "anno": 1997, "nota": "Fantascienza elegante con Ethan Hawke e Uma Thurman"},
+    {"ora": "21:15", "canale": "Iris", "titolo": "Attacco a Mumbai – Una vera storia di coraggio", "anno": 2018, "nota": "Thriller teso sull'assalto al Taj Mahal Palace"},
+    {"ora": "21:30", "canale": "Rai 1", "titolo": "Maria", "anno": 2024, "nota": "Prima tv: Angelina Jolie è Maria Callas, regia Larraín"},
+    {"ora": "21:20", "canale": "Cielo", "titolo": "Sette anni in Tibet", "anno": 1997, "rt": 56, "nota": "Brad Pitt alpinista tra l'Himalaya e il Dalai Lama"}
+  ],
+  "fonti": [
+    "https://www.maridacaterini.it/programmazione-tv/498784-stasera-in-tv-7-dicembre-2026-programmi-film.html",
+    "https://www.dituttounpop.it/guida-tv-lunedi-7-dicembre-2026-cosa-vedere-stasera-in-tv/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-lunedi-7-dicembre-2026-orari-e-canali-di-calcio-basket-e-volley",
+    "https://cpop.it/notizie/dove-vedere-fiorentina-cagliari-oggi-7-dicembre-2026-orario-canali-tv-e-streaming",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-lunedi-7-dicembre-posticipi-serie-a-serie-c-primavera-e-basket-femminile-983350",
+    "https://www.rottentomatoes.com/m/ratatouille",
+    "https://editorial.rottentomatoes.com/guide/best-1986-movies-ranked-by-tomatometer/",
+    "https://editorial.rottentomatoes.com/guide/all-dreamworks-animation-movies-ranked/",
+    "https://www.rottentomatoes.com/m/1079716-seven_years_in_tibet"
+  ]
+}
