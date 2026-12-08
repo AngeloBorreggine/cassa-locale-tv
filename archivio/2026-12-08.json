@@ -1,0 +1,35 @@
+{
+  "giorno": "2026-12-08",
+  "generato": "2026-12-08T09:00:00+01:00",
+  "titolo": "Immacolata di Champions: Roma e Napoli in casa, Barcellona-City e Belve",
+  "in_evidenza": [
+    {"ora": "21:00", "canale": "Sky Sport Uno / NOW", "titolo": "Champions League: Roma – Sporting Lisbona", "tipo": "partita", "nota": "Sesta giornata all'Olimpico, solo su Sky e NOW"},
+    {"ora": "21:00", "canale": "Sky Sport Arena / NOW", "titolo": "Champions League: Napoli – Club Brugge", "tipo": "partita", "nota": "Sesta giornata al Maradona, solo su Sky e NOW"},
+    {"ora": "21:00", "canale": "Sky Sport Calcio / NOW", "titolo": "Champions League: Barcellona – Manchester City", "tipo": "partita", "nota": "Il big match europeo della serata"},
+    {"ora": "21:15", "canale": "Rai 3", "titolo": "Indovina chi viene a cena", "tipo": "inchiesta", "nota": "Le inchieste di Sabrina Giannini"},
+    {"ora": "21:20", "canale": "Rai 2", "titolo": "Belve", "tipo": "show", "nota": "Le interviste di Francesca Fagnani, puntata inedita"}
+  ],
+  "cult": [
+    {"titolo": "Baby Driver – Il genio della fuga", "anno": 2017, "rt": 92, "nota": "Rapine e inseguimenti a tempo di musica, firma Edgar Wright"},
+    {"titolo": "Il fuggitivo", "anno": 1993, "rt": 96, "nota": "Harrison Ford braccato da un implacabile Tommy Lee Jones"},
+    {"titolo": "Il gigante di ferro", "anno": 1999, "rt": 96, "nota": "Un bambino e un robot gigante, animazione da lacrime"}
+  ],
+  "film_gratis": [
+    {"ora": "21:15", "canale": "Iris", "titolo": "La stella di latta", "anno": 1957, "rt": 89, "nota": "Western di Anthony Mann con Henry Fonda, solido classico"},
+    {"ora": "21:40", "canale": "TV8", "titolo": "Robin Hood – Principe dei ladri", "anno": 1991, "nota": "Costner e un Alan Rickman cattivo memorabile"},
+    {"ora": "21:15", "canale": "La7 Cinema", "titolo": "The Vanishing – Scomparsa", "anno": 2018, "nota": "Thriller teso su un faro scozzese con Gerard Butler"},
+    {"ora": "21:00", "canale": "Italia 2", "titolo": "Ted", "anno": 2012, "nota": "L'orsacchiotto sboccato di Seth MacFarlane, risate scorrette"}
+  ],
+  "fonti": [
+    "https://www.maridacaterini.it/programmazione-tv/498843-stasera-in-tv-8-dicembre-2026-programmi-film.html",
+    "https://www.dituttounpop.it/guida-tv-martedi-1-dicembre-2026-cosa-ce-da-vedere-stasera-in-tv-2/",
+    "https://www.mymovies.it/cinemanews/2026/197718/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-martedi-8-dicembre-2026-orari-e-canali-di-calcio-basket-e-volley",
+    "https://cpop.it/notizie/dove-vedere-roma-sporting-lisbona-oggi-orario-canali-tv-e-streaming-champions-league",
+    "https://cpop.it/notizie/dove-vedere-napoli-club-brugge-oggi-orario-canali-tv-e-streaming-della-champions-league",
+    "https://www.rottentomatoes.com/m/baby_driver",
+    "https://www.rottentomatoes.com/m/the_fugitive_1993",
+    "https://rottentomatoes.com/m/iron_giant",
+    "https://rottentomatoes.com/m/tin_star"
+  ]
+}
