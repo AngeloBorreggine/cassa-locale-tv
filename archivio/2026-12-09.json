@@ -1,0 +1,33 @@
+{
+  "giorno": "2026-12-09",
+  "generato": "2026-12-09T09:00:00+01:00",
+  "titolo": "Champions: Dortmund-Inter su Prime, Arsenal-Real in chiaro su TV8, Como a Siviglia",
+  "in_evidenza": [
+    {"ora": "21:00", "canale": "Prime Video", "titolo": "Champions League: Borussia Dortmund – Inter", "tipo": "partita", "nota": "Sesta giornata, nerazzurri al Westfalenstadion, esclusiva Prime"},
+    {"ora": "21:00", "canale": "TV8 / Sky Sport Calcio / NOW", "titolo": "Champions League: Arsenal – Real Madrid", "tipo": "partita", "nota": "Il big match europeo, gratis in chiaro su TV8"},
+    {"ora": "18:45", "canale": "Sky Sport Uno / NOW", "titolo": "Champions League: Real Betis – Como", "tipo": "partita", "nota": "Il Como in trasferta a Siviglia, anticipo pomeridiano"},
+    {"ora": "21:15", "canale": "Rai 3", "titolo": "Chi l'ha visto?", "tipo": "inchiesta", "nota": "Casi di cronaca e persone scomparse con Federica Sciarelli"},
+    {"ora": "21:20", "canale": "Canale 5", "titolo": "Panariello sotto l'albero", "tipo": "show", "nota": "Lo show natalizio di Giorgio Panariello"}
+  ],
+  "cult": [
+    {"titolo": "The Nice Guys", "anno": 2016, "rt": 91, "nota": "Crowe e Gosling detective sgangherati nella Los Angeles anni '70"},
+    {"titolo": "Hell or High Water", "anno": 2016, "rt": 97, "nota": "Due fratelli rapinano banche in Texas, Jeff Bridges li bracca"},
+    {"titolo": "Ex Machina", "anno": 2015, "rt": 92, "nota": "Thriller fantascientifico su un'intelligenza artificiale seducente"}
+  ],
+  "film_gratis": [
+    {"ora": "21:23", "canale": "Italia 1", "titolo": "Fast X", "anno": 2023, "nota": "Toretto e famiglia contro Jason Momoa, azione senza freni"},
+    {"ora": "21:07", "canale": "20", "titolo": "Red Sparrow", "anno": 2018, "nota": "Jennifer Lawrence spia russa, thriller freddo e teso"},
+    {"ora": "21:05", "canale": "TV2000", "titolo": "Amistad", "anno": 1997, "nota": "Spielberg racconta la rivolta di una nave negriera"},
+    {"ora": "21:00", "canale": "Cine34", "titolo": "Figli", "anno": 2020, "nota": "Mastandrea e Cortellesi, commedia amara sulla genitorialità"}
+  ],
+  "fonti": [
+    "https://www.maridacaterini.it/programmazione-tv/498904-stasera-in-tv-mercoledi-9-dicembre-2026-cosa-vedere-guida-tv.html",
+    "https://www.dituttounpop.it/guida-tv-mercoledi-9-dicembre-2026-cosa-vedere-stasera-in-tv/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-mercoledi-9-dicembre-2026-orari-e-canali-di-calcio-tennis-e-volley",
+    "https://cpop.it/notizie/dove-vedere-real-betis-como-oggi-9-dicembre-orario-canali-tv-e-streaming-champions-league",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-mercoledi-9-dicembre-champions-league-basket-volley-983580",
+    "https://www.rottentomatoes.com/m/the_nice_guys",
+    "https://www.rottentomatoes.com/m/hell_or_high_water",
+    "https://www.rottentomatoes.com/m/ex_machina"
+  ]
+}
