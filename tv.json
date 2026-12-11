@@ -1,33 +1,35 @@
 {
-  "giorno": "2026-12-10",
-  "generato": "2026-12-10T09:00:00+01:00",
-  "titolo": "Europa League: Milan-Sunderland su Sky, Leverkusen-Besiktas in chiaro su TV8, Juve e Atalanta in trasferta",
+  "giorno": "2026-12-11",
+  "generato": "2026-12-11T09:00:00+01:00",
+  "titolo": "Udinese-Frosinone su DAZN, Eurolega con Virtus Bologna, Quarto Grado e ultima di Crozza",
   "in_evidenza": [
-    {"ora": "21:00", "canale": "Sky Sport Uno / NOW", "titolo": "Europa League: Milan – Sunderland", "tipo": "partita", "nota": "Rossoneri a San Siro contro gli inglesi, solo pay"},
-    {"ora": "21:00", "canale": "TV8 / Sky Sport Calcio / NOW", "titolo": "Europa League: Bayer Leverkusen – Besiktas", "tipo": "partita", "nota": "La partita gratis della serata, in chiaro su TV8"},
-    {"ora": "18:40", "canale": "Sky Sport Uno / NOW", "titolo": "Europa League: Hapoel Beer Sheva – Juventus", "tipo": "partita", "nota": "Juventus in trasferta, anticipo del tardo pomeriggio"},
-    {"ora": "18:40", "canale": "Sky Sport Arena / NOW", "titolo": "Conference League: Riga – Atalanta", "tipo": "partita", "nota": "Atalanta in Lettonia, anticipo del tardo pomeriggio"},
-    {"ora": "21:15", "canale": "Italia 1", "titolo": "Le Iene", "tipo": "inchiesta", "nota": "Servizi d'inchiesta e scherzi della serata"}
+    {"ora": "20:45", "canale": "DAZN", "titolo": "Serie A: Udinese – Frosinone", "tipo": "partita", "nota": "Anticipo della 15ª giornata, unica Serie A della sera"},
+    {"ora": "20:20", "canale": "Sky Sport Basket / NOW", "titolo": "Eurolega: Virtus Bologna – Maccabi Tel Aviv", "tipo": "sport", "nota": "Virtus in casa contro il Maccabi"},
+    {"ora": "20:10", "canale": "Sky Sport Arena / NOW", "titolo": "Eurolega: Panathinaikos – Olympiacos", "tipo": "sport", "nota": "Derby di Atene, la sfida più calda d'Europa"},
+    {"ora": "21:33", "canale": "Rete 4", "titolo": "Quarto Grado", "tipo": "inchiesta", "nota": "Nuzzi e i casi di cronaca nera"},
+    {"ora": "21:15", "canale": "La7", "titolo": "Propaganda Live", "tipo": "inchiesta", "nota": "Attualità e satira con Zoro e la band"}
   ],
   "cult": [
-    {"titolo": "Ricomincio da capo", "anno": 1993, "rt": 93, "nota": "Bill Murray intrappolato nello stesso giorno, commedia perfetta"},
-    {"titolo": "La storia fantastica", "anno": 1987, "rt": 93, "nota": "Fiaba d'avventura ironica di Rob Reiner, duelli e battute cult"},
-    {"titolo": "Up", "anno": 2009, "rt": 98, "nota": "Pixar: un anziano vola via con casa e palloncini"}
+    {"titolo": "Zootropolis", "anno": 2016, "rt": 98, "nota": "Coniglietta poliziotta e volpe truffatrice risolvono un giallo animato"},
+    {"titolo": "Chi ha incastrato Roger Rabbit", "anno": 1988, "rt": 96, "nota": "Noir comico tra attori veri e cartoni animati"},
+    {"titolo": "Galline in fuga", "anno": 2000, "rt": 97, "nota": "Aardman: grande fuga dal pollaio in plastilina"}
   ],
   "film_gratis": [
-    {"ora": "21:13", "canale": "Iris", "titolo": "Payback – La rivincita di Porter", "anno": 1999, "nota": "Mel Gibson ladro vendicativo, noir duro e ironico"},
-    {"ora": "21:09", "canale": "20", "titolo": "Land of Bad", "anno": 2024, "nota": "Russell Crowe guida dal cielo una missione finita male"},
-    {"ora": "21:15", "canale": "La7 Cinema", "titolo": "The Shipping News – Ombre dal profondo", "anno": 2001, "nota": "Dramma di Hallström con Kevin Spacey a Terranova"},
-    {"ora": "21:07", "canale": "Twentyseven", "titolo": "Piccola peste", "anno": 1990, "nota": "Commedia per famiglie su un bambino terribile adottato"}
+    {"ora": "21:17", "canale": "Iris", "titolo": "Fuga da Alcatraz", "anno": 1979, "rt": 97, "nota": "Eastwood evade dal carcere più duro: classico teso"},
+    {"ora": "21:10", "canale": "20", "titolo": "The Bourne Ultimatum – Il ritorno dello sciacallo", "anno": 2007, "rt": 92, "nota": "Il miglior Bourne: azione serrata, inseguimenti memorabili"},
+    {"ora": "21:20", "canale": "La7 Cinema", "titolo": "Misery non deve morire", "anno": 1990, "rt": 86, "nota": "Kathy Bates fan psicopatica, thriller da Stephen King"},
+    {"ora": "21:40", "canale": "TV8", "titolo": "Jumanji – Benvenuti nella giungla", "anno": 2017, "nota": "Avventura comica con Dwayne Johnson, leggera e divertente"}
   ],
   "fonti": [
-    "https://cpop.it/notizie/guida-tv-giovedi-10-dicembre-2026-cosa-vedere-stasera-in-tv",
-    "https://www.maridacaterini.it/programmazione-tv/498906-stasera-in-tv-giovedi-10-dicembre-2026-cosa-vedere-guida-tv.html",
-    "https://www.dituttounpop.it/guida-tv-giovedi-10-dicembre-2026-cosa-vedere-stasera-in-tv/",
-    "https://cpop.it/notizie/sport-in-tv-oggi-giovedi-10-dicembre-2026-orari-e-canali-di-calcio-tennis-e-basket",
-    "https://cpop.it/notizie/dove-vedere-milan-sunderland-di-europa-league-stasera-10-dicembre-2026-orario-tv-e-streaming",
-    "https://www.rottentomatoes.com/m/groundhog_day",
-    "https://www.rottentomatoes.com/m/princess_bride",
-    "https://www.rottentomatoes.com/m/up"
+    "https://www.maridacaterini.it/programmazione-tv/498909-stasera-in-tv-venerdi-11-dicembre-2026-cosa-vedere-guida-tv.html",
+    "https://www.dituttounpop.it/guida-tv-venerdi-11-dicembre-2026-cosa-vedere-stasera-in-tv/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-venerdi-11-dicembre-2026-orari-e-canali-di-calcio-tennis-e-basket",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-venerdi-11-dicembre-serie-a-eurolega-basket-libera-donne-e-pallanuoto-983898",
+    "https://www.rottentomatoes.com/m/zootopia",
+    "https://www.rottentomatoes.com/m/who_framed_roger_rabbit",
+    "https://www.rottentomatoes.com/m/chicken_run",
+    "https://www.rottentomatoes.com/m/escape_from_alcatraz",
+    "https://www.rottentomatoes.com/m/bourne_ultimatum",
+    "https://www.rottentomatoes.com/m/misery"
   ]
 }
