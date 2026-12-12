@@ -1,35 +1,36 @@
 {
-  "giorno": "2026-12-11",
-  "generato": "2026-12-11T09:00:00+01:00",
-  "titolo": "Udinese-Frosinone su DAZN, Eurolega con Virtus Bologna, Quarto Grado e ultima di Crozza",
+  "giorno": "2026-12-12",
+  "generato": "2026-12-12T09:00:00+01:00",
+  "titolo": "Como-Bologna in Serie A, semifinale di Ballando e finale di Tu si que vales",
   "in_evidenza": [
-    {"ora": "20:45", "canale": "DAZN", "titolo": "Serie A: Udinese – Frosinone", "tipo": "partita", "nota": "Anticipo della 15ª giornata, unica Serie A della sera"},
-    {"ora": "20:20", "canale": "Sky Sport Basket / NOW", "titolo": "Eurolega: Virtus Bologna – Maccabi Tel Aviv", "tipo": "sport", "nota": "Virtus in casa contro il Maccabi"},
-    {"ora": "20:10", "canale": "Sky Sport Arena / NOW", "titolo": "Eurolega: Panathinaikos – Olympiacos", "tipo": "sport", "nota": "Derby di Atene, la sfida più calda d'Europa"},
-    {"ora": "21:33", "canale": "Rete 4", "titolo": "Quarto Grado", "tipo": "inchiesta", "nota": "Nuzzi e i casi di cronaca nera"},
-    {"ora": "21:15", "canale": "La7", "titolo": "Propaganda Live", "tipo": "inchiesta", "nota": "Attualità e satira con Zoro e la band"}
+    {"ora": "20:45", "canale": "Sky Sport Uno / DAZN", "titolo": "Serie A: Como – Bologna", "tipo": "partita", "nota": "Posticipo serale del sabato, 15ª giornata"},
+    {"ora": "20:45", "canale": "Rai Sport / DAZN", "titolo": "Volley A1 femminile: Chieri – Scandicci", "tipo": "sport", "nota": "Big match del volley femminile in chiaro"},
+    {"ora": "21:30", "canale": "Rai 1", "titolo": "Ballando con le stelle", "tipo": "show", "nota": "Semifinale del talent di Milly Carlucci"},
+    {"ora": "21:20", "canale": "Canale 5", "titolo": "Tu si que vales", "tipo": "show", "nota": "Serata finale del talent show"},
+    {"ora": "20:35", "canale": "La7", "titolo": "In altre parole", "tipo": "inchiesta", "nota": "Attualità e approfondimento con Gramellini"}
   ],
   "cult": [
-    {"titolo": "Zootropolis", "anno": 2016, "rt": 98, "nota": "Coniglietta poliziotta e volpe truffatrice risolvono un giallo animato"},
-    {"titolo": "Chi ha incastrato Roger Rabbit", "anno": 1988, "rt": 96, "nota": "Noir comico tra attori veri e cartoni animati"},
-    {"titolo": "Galline in fuga", "anno": 2000, "rt": 97, "nota": "Aardman: grande fuga dal pollaio in plastilina"}
+    {"titolo": "Inside Out", "anno": 2015, "rt": 98, "nota": "Pixar: le emozioni di una ragazzina diventano personaggi"},
+    {"titolo": "L.A. Confidential", "anno": 1997, "rt": 99, "nota": "Noir poliziesco nella Los Angeles corrotta anni Cinquanta"},
+    {"titolo": "Il Signore degli Anelli – Il ritorno del re", "anno": 2003, "rt": 94, "nota": "Gran finale epico della trilogia, undici Oscar"}
   ],
   "film_gratis": [
-    {"ora": "21:17", "canale": "Iris", "titolo": "Fuga da Alcatraz", "anno": 1979, "rt": 97, "nota": "Eastwood evade dal carcere più duro: classico teso"},
-    {"ora": "21:10", "canale": "20", "titolo": "The Bourne Ultimatum – Il ritorno dello sciacallo", "anno": 2007, "rt": 92, "nota": "Il miglior Bourne: azione serrata, inseguimenti memorabili"},
-    {"ora": "21:20", "canale": "La7 Cinema", "titolo": "Misery non deve morire", "anno": 1990, "rt": 86, "nota": "Kathy Bates fan psicopatica, thriller da Stephen King"},
-    {"ora": "21:40", "canale": "TV8", "titolo": "Jumanji – Benvenuti nella giungla", "anno": 2017, "nota": "Avventura comica con Dwayne Johnson, leggera e divertente"}
+    {"ora": "21:10", "canale": "Italia 2", "titolo": "Tremors", "anno": 1990, "rt": 88, "nota": "Vermi giganti nel deserto: B-movie cult divertentissimo"},
+    {"ora": "21:10", "canale": "Rai Movie", "titolo": "The Wolf of Wall Street", "anno": 2013, "rt": 79, "nota": "Scorsese e DiCaprio, eccessi di Borsa travolgenti"},
+    {"ora": "21:15", "canale": "La7 Cinema", "titolo": "Rocky III", "anno": 1982, "rt": 66, "nota": "Stallone contro Mr. T, pura epica anni Ottanta"},
+    {"ora": "21:15", "canale": "Rai Storia", "titolo": "Rocco e i suoi fratelli", "anno": 1960, "nota": "Capolavoro di Visconti, per chi vuole grande cinema"}
   ],
   "fonti": [
-    "https://www.maridacaterini.it/programmazione-tv/498909-stasera-in-tv-venerdi-11-dicembre-2026-cosa-vedere-guida-tv.html",
-    "https://www.dituttounpop.it/guida-tv-venerdi-11-dicembre-2026-cosa-vedere-stasera-in-tv/",
-    "https://cpop.it/notizie/sport-in-tv-oggi-venerdi-11-dicembre-2026-orari-e-canali-di-calcio-tennis-e-basket",
-    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-venerdi-11-dicembre-serie-a-eurolega-basket-libera-donne-e-pallanuoto-983898",
-    "https://www.rottentomatoes.com/m/zootopia",
-    "https://www.rottentomatoes.com/m/who_framed_roger_rabbit",
-    "https://www.rottentomatoes.com/m/chicken_run",
-    "https://www.rottentomatoes.com/m/escape_from_alcatraz",
-    "https://www.rottentomatoes.com/m/bourne_ultimatum",
-    "https://www.rottentomatoes.com/m/misery"
+    "https://www.maridacaterini.it/programmazione-tv/499102-stasera-in-tv-sabato-12-dicembre-2026-cosa-vedere.html",
+    "https://www.dituttounpop.it/guida-tv-sabato-12-dicembre-2026-cosa-vedere-stasera-in-tv/",
+    "https://www.mymovies.it/cinemanews/2026/197759/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-sabato-12-dicembre-2026-orari-e-canali-di-calcio-tennis-e-volley",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-sabato-12-dicembre-serie-a-gigante-m-discesa-d-e-volley-984048",
+    "https://www.rottentomatoes.com/m/inside_out_2015",
+    "https://www.rottentomatoes.com/m/la_confidential",
+    "https://www.rottentomatoes.com/m/the_lord_of_the_rings_the_return_of_the_king",
+    "https://www.rottentomatoes.com/m/tremors",
+    "https://www.rottentomatoes.com/m/the_wolf_of_wall_street_2013",
+    "https://www.rottentomatoes.com/m/rocky_iii"
   ]
 }
