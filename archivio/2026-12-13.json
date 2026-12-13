@@ -1,0 +1,37 @@
+{
+  "giorno": "2026-12-13",
+  "generato": "2026-12-13T09:00:00+01:00",
+  "titolo": "Napoli-Milan chiude la domenica di Serie A, Report e Che tempo che fa",
+  "in_evidenza": [
+    {"ora": "20:45", "canale": "DAZN", "titolo": "Serie A: Napoli – Milan", "tipo": "partita", "nota": "Big match serale della 15ª giornata"},
+    {"ora": "21:00", "canale": "DAZN", "titolo": "Liga: Real Madrid – Osasuna", "tipo": "partita", "nota": "I blancos al Bernabéu in contemporanea"},
+    {"ora": "19:55", "canale": "Sky Sport Uno", "titolo": "Premier League: Crystal Palace – Manchester United", "tipo": "partita", "nota": "Aperitivo inglese prima del posticipo di Serie A"},
+    {"ora": "20:30", "canale": "Rai 3", "titolo": "Report", "tipo": "inchiesta", "nota": "L'inchiesta di Sigfrido Ranucci"},
+    {"ora": "20:00", "canale": "Nove", "titolo": "Che tempo che fa", "tipo": "show", "nota": "Il talk della domenica di Fabio Fazio"}
+  ],
+  "cult": [
+    {"titolo": "Cena con delitto – Knives Out", "anno": 2019, "rt": 97, "nota": "Giallo brillante con Daniel Craig detective sornione"},
+    {"titolo": "Alla ricerca di Nemo", "anno": 2003, "rt": 99, "nota": "Pixar: un pesce pagliaccio attraversa l'oceano per il figlio"},
+    {"titolo": "Dune – Parte due", "anno": 2024, "rt": 92, "nota": "Villeneuve chiude l'epopea di Arrakis, spettacolo puro"}
+  ],
+  "film_gratis": [
+    {"ora": "21:15", "canale": "La7 Cinema", "titolo": "C'era una volta a… Hollywood", "anno": 2019, "rt": 86, "nota": "Tarantino con DiCaprio e Pitt, finale da applausi"},
+    {"ora": "21:15", "canale": "Iris", "titolo": "I tre giorni del Condor", "anno": 1975, "rt": 89, "nota": "Redford braccato dalla CIA, spy thriller di classe"},
+    {"ora": "21:45", "canale": "La7", "titolo": "Il cliente", "anno": 1994, "rt": 77, "nota": "Thriller giudiziario da Grisham con Susan Sarandon"},
+    {"ora": "21:20", "canale": "Rai 4", "titolo": "Assassinio a Venezia", "anno": 2023, "rt": 75, "nota": "Poirot di Branagh tra fantasmi in laguna"}
+  ],
+  "fonti": [
+    "https://www.maridacaterini.it/programmazione-tv/499236-stasera-in-tv-13-dicembre-2026-programmi-film.html",
+    "https://www.dituttounpop.it/guida-tv-domenica-13-dicembre-2026-cosa-vedere-stasera-in-tv/",
+    "https://www.mymovies.it/cinemanews/2026/197760/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-domenica-13-dicembre-2026-orari-e-canali-di-calcio-basket-e-volley",
+    "https://www.virgilio.it/sport/serie-a-15-esima-giornata-dove-vederla-le-partite-di-oggi-orari-diretta-tv-streaming-gratis-983771",
+    "https://www.rottentomatoes.com/m/knives_out",
+    "https://www.rottentomatoes.com/m/finding_nemo",
+    "https://www.rottentomatoes.com/m/dune_part_two",
+    "https://www.rottentomatoes.com/m/once_upon_a_time_in_hollywood",
+    "https://www.rottentomatoes.com/m/three_days_of_the_condor",
+    "https://www.rottentomatoes.com/m/client",
+    "https://www.rottentomatoes.com/m/a_haunting_in_venice"
+  ]
+}

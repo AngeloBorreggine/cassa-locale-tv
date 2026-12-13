@@ -1,36 +1,37 @@
 {
-  "giorno": "2026-12-12",
-  "generato": "2026-12-12T09:00:00+01:00",
-  "titolo": "Como-Bologna in Serie A, semifinale di Ballando e finale di Tu si que vales",
+  "giorno": "2026-12-13",
+  "generato": "2026-12-13T09:00:00+01:00",
+  "titolo": "Napoli-Milan chiude la domenica di Serie A, Report e Che tempo che fa",
   "in_evidenza": [
-    {"ora": "20:45", "canale": "Sky Sport Uno / DAZN", "titolo": "Serie A: Como – Bologna", "tipo": "partita", "nota": "Posticipo serale del sabato, 15ª giornata"},
-    {"ora": "20:45", "canale": "Rai Sport / DAZN", "titolo": "Volley A1 femminile: Chieri – Scandicci", "tipo": "sport", "nota": "Big match del volley femminile in chiaro"},
-    {"ora": "21:30", "canale": "Rai 1", "titolo": "Ballando con le stelle", "tipo": "show", "nota": "Semifinale del talent di Milly Carlucci"},
-    {"ora": "21:20", "canale": "Canale 5", "titolo": "Tu si que vales", "tipo": "show", "nota": "Serata finale del talent show"},
-    {"ora": "20:35", "canale": "La7", "titolo": "In altre parole", "tipo": "inchiesta", "nota": "Attualità e approfondimento con Gramellini"}
+    {"ora": "20:45", "canale": "DAZN", "titolo": "Serie A: Napoli – Milan", "tipo": "partita", "nota": "Big match serale della 15ª giornata"},
+    {"ora": "21:00", "canale": "DAZN", "titolo": "Liga: Real Madrid – Osasuna", "tipo": "partita", "nota": "I blancos al Bernabéu in contemporanea"},
+    {"ora": "19:55", "canale": "Sky Sport Uno", "titolo": "Premier League: Crystal Palace – Manchester United", "tipo": "partita", "nota": "Aperitivo inglese prima del posticipo di Serie A"},
+    {"ora": "20:30", "canale": "Rai 3", "titolo": "Report", "tipo": "inchiesta", "nota": "L'inchiesta di Sigfrido Ranucci"},
+    {"ora": "20:00", "canale": "Nove", "titolo": "Che tempo che fa", "tipo": "show", "nota": "Il talk della domenica di Fabio Fazio"}
   ],
   "cult": [
-    {"titolo": "Inside Out", "anno": 2015, "rt": 98, "nota": "Pixar: le emozioni di una ragazzina diventano personaggi"},
-    {"titolo": "L.A. Confidential", "anno": 1997, "rt": 99, "nota": "Noir poliziesco nella Los Angeles corrotta anni Cinquanta"},
-    {"titolo": "Il Signore degli Anelli – Il ritorno del re", "anno": 2003, "rt": 94, "nota": "Gran finale epico della trilogia, undici Oscar"}
+    {"titolo": "Cena con delitto – Knives Out", "anno": 2019, "rt": 97, "nota": "Giallo brillante con Daniel Craig detective sornione"},
+    {"titolo": "Alla ricerca di Nemo", "anno": 2003, "rt": 99, "nota": "Pixar: un pesce pagliaccio attraversa l'oceano per il figlio"},
+    {"titolo": "Dune – Parte due", "anno": 2024, "rt": 92, "nota": "Villeneuve chiude l'epopea di Arrakis, spettacolo puro"}
   ],
   "film_gratis": [
-    {"ora": "21:10", "canale": "Italia 2", "titolo": "Tremors", "anno": 1990, "rt": 88, "nota": "Vermi giganti nel deserto: B-movie cult divertentissimo"},
-    {"ora": "21:10", "canale": "Rai Movie", "titolo": "The Wolf of Wall Street", "anno": 2013, "rt": 79, "nota": "Scorsese e DiCaprio, eccessi di Borsa travolgenti"},
-    {"ora": "21:15", "canale": "La7 Cinema", "titolo": "Rocky III", "anno": 1982, "rt": 66, "nota": "Stallone contro Mr. T, pura epica anni Ottanta"},
-    {"ora": "21:15", "canale": "Rai Storia", "titolo": "Rocco e i suoi fratelli", "anno": 1960, "nota": "Capolavoro di Visconti, per chi vuole grande cinema"}
+    {"ora": "21:15", "canale": "La7 Cinema", "titolo": "C'era una volta a… Hollywood", "anno": 2019, "rt": 86, "nota": "Tarantino con DiCaprio e Pitt, finale da applausi"},
+    {"ora": "21:15", "canale": "Iris", "titolo": "I tre giorni del Condor", "anno": 1975, "rt": 89, "nota": "Redford braccato dalla CIA, spy thriller di classe"},
+    {"ora": "21:45", "canale": "La7", "titolo": "Il cliente", "anno": 1994, "rt": 77, "nota": "Thriller giudiziario da Grisham con Susan Sarandon"},
+    {"ora": "21:20", "canale": "Rai 4", "titolo": "Assassinio a Venezia", "anno": 2023, "rt": 75, "nota": "Poirot di Branagh tra fantasmi in laguna"}
   ],
   "fonti": [
-    "https://www.maridacaterini.it/programmazione-tv/499102-stasera-in-tv-sabato-12-dicembre-2026-cosa-vedere.html",
-    "https://www.dituttounpop.it/guida-tv-sabato-12-dicembre-2026-cosa-vedere-stasera-in-tv/",
-    "https://www.mymovies.it/cinemanews/2026/197759/",
-    "https://cpop.it/notizie/sport-in-tv-oggi-sabato-12-dicembre-2026-orari-e-canali-di-calcio-tennis-e-volley",
-    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-sabato-12-dicembre-serie-a-gigante-m-discesa-d-e-volley-984048",
-    "https://www.rottentomatoes.com/m/inside_out_2015",
-    "https://www.rottentomatoes.com/m/la_confidential",
-    "https://www.rottentomatoes.com/m/the_lord_of_the_rings_the_return_of_the_king",
-    "https://www.rottentomatoes.com/m/tremors",
-    "https://www.rottentomatoes.com/m/the_wolf_of_wall_street_2013",
-    "https://www.rottentomatoes.com/m/rocky_iii"
+    "https://www.maridacaterini.it/programmazione-tv/499236-stasera-in-tv-13-dicembre-2026-programmi-film.html",
+    "https://www.dituttounpop.it/guida-tv-domenica-13-dicembre-2026-cosa-vedere-stasera-in-tv/",
+    "https://www.mymovies.it/cinemanews/2026/197760/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-domenica-13-dicembre-2026-orari-e-canali-di-calcio-basket-e-volley",
+    "https://www.virgilio.it/sport/serie-a-15-esima-giornata-dove-vederla-le-partite-di-oggi-orari-diretta-tv-streaming-gratis-983771",
+    "https://www.rottentomatoes.com/m/knives_out",
+    "https://www.rottentomatoes.com/m/finding_nemo",
+    "https://www.rottentomatoes.com/m/dune_part_two",
+    "https://www.rottentomatoes.com/m/once_upon_a_time_in_hollywood",
+    "https://www.rottentomatoes.com/m/three_days_of_the_condor",
+    "https://www.rottentomatoes.com/m/client",
+    "https://www.rottentomatoes.com/m/a_haunting_in_venice"
   ]
 }
