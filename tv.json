@@ -1,34 +1,40 @@
 {
-  "giorno": "2026-12-14",
-  "generato": "2026-12-14T09:00:00+01:00",
-  "titolo": "Juventus-Monza chiude la giornata di Serie A, Quarta Repubblica e GialappaShow",
+  "giorno": "2026-12-15",
+  "generato": "2026-12-15T08:54:59+01:00",
+  "titolo": "Bologna-Palermo di Coppa Italia in chiaro, diMartedì ed Eros Ramazzotti a San Siro",
   "in_evidenza": [
-    {"ora": "20:45", "canale": "Sky Sport Uno / DAZN", "titolo": "Serie A: Juventus – Monza", "tipo": "partita", "nota": "Posticipo del lunedì all'Allianz Stadium"},
-    {"ora": "21:00", "canale": "Sky Sport Arena", "titolo": "Premier League: Hull City – Tottenham", "tipo": "partita", "nota": "Monday night inglese in contemporanea"},
-    {"ora": "21:00", "canale": "DAZN", "titolo": "Liga: Espanyol – Celta Vigo", "tipo": "partita", "nota": "Lunedì spagnolo a Barcellona"},
-    {"ora": "21:30", "canale": "Rete 4", "titolo": "Quarta Repubblica", "tipo": "inchiesta", "nota": "Attualità e politica con Nicola Porro"},
-    {"ora": "21:40", "canale": "TV8", "titolo": "GialappaShow", "tipo": "show", "nota": "La Gialappa's tra parodie e ospiti comici"}
+    {"ora": "21:00", "canale": "Italia 1", "titolo": "Coppa Italia: Bologna – Palermo", "tipo": "partita", "nota": "Ottavo di finale al Dall'Ara, in chiaro"},
+    {"ora": "21:00", "canale": "DAZN", "titolo": "Copa del Rey: Real Saragozza – Barcellona", "tipo": "partita", "nota": "Sedicesimi di finale, gara unica"},
+    {"ora": "20:30", "canale": "Sky Sport Uno / Sky Sport Basket", "titolo": "Eurolega: Virtus Bologna – Asvel", "tipo": "sport", "nota": "Basket europeo, anche in streaming su NOW"},
+    {"ora": "21:15", "canale": "La7", "titolo": "diMartedì", "tipo": "inchiesta", "nota": "Attualità e politica con Giovanni Floris"},
+    {"ora": "21:20", "canale": "Canale 5", "titolo": "Eros Ramazzotti – Una storia importante", "tipo": "show", "nota": "Concerto a San Siro con Giorgia, Max Pezzali ed Elisa"}
   ],
   "cult": [
-    {"titolo": "Toy Story 2 – Woody e Buzz alla riscossa", "anno": 1999, "rt": 100, "nota": "Woody rapito da un collezionista, Buzz guida il salvataggio"},
-    {"titolo": "Pulp Fiction", "anno": 1994, "rt": 92, "nota": "Tarantino intreccia sicari, pugili e rapinatori: dialoghi leggendari"},
-    {"titolo": "Mission: Impossible – Dead Reckoning Parte uno", "anno": 2023, "rt": 96, "nota": "Tom Cruise contro un'intelligenza artificiale, stunt da capogiro"}
+    {"titolo": "The Suicide Squad – Missione suicida", "anno": 2021, "rt": 90, "nota": "James Gunn scatena antieroi DC in una missione folle"},
+    {"titolo": "Spy", "anno": 2015, "rt": 94, "nota": "Melissa McCarthy da scrivania ad agente sul campo, si ride"},
+    {"titolo": "Police Story 3: Supercop", "anno": 1992, "rt": 92, "nota": "Jackie Chan e Michelle Yeoh, acrobazie da capogiro"}
   ],
   "film_gratis": [
-    {"ora": "22:55", "canale": "Rai Movie", "titolo": "C'era una volta il West", "anno": 1968, "rt": 96, "nota": "Il capolavoro western di Leone, musiche di Morricone"},
-    {"ora": "23:15", "canale": "La7", "titolo": "Il caso Spotlight", "anno": 2015, "rt": 97, "nota": "Inchiesta del Boston Globe, Oscar al miglior film"},
-    {"ora": "21:10", "canale": "Twentyseven", "titolo": "Elf", "anno": 2003, "rt": 85, "nota": "Will Ferrell elfo a New York, commedia natalizia"},
-    {"ora": "21:15", "canale": "Iris", "titolo": "Sherlock Holmes", "anno": 2009, "rt": 69, "nota": "Guy Ritchie, Downey Jr. e Law: azione vittoriana"}
+    {"ora": "21:20", "canale": "Rai 4", "titolo": "Hit Man – Killer per caso", "anno": 2023, "rt": 95, "nota": "Glen Powell finto sicario nella commedia noir di Linklater"},
+    {"ora": "22:45", "canale": "Rai Movie", "titolo": "Nuovo Cinema Paradiso", "anno": 1988, "rt": 91, "nota": "Tornatore da Oscar, musiche di Morricone"},
+    {"ora": "23:06", "canale": "Iris", "titolo": "Il giorno dello sciacallo", "anno": 1973, "rt": 91, "nota": "Un killer contro De Gaulle: thriller impeccabile di Zinnemann"},
+    {"ora": "21:20", "canale": "Rai 5", "titolo": "Bones and All", "anno": 2022, "rt": 82, "nota": "Guadagnino e Chalamet: amore e cannibalismo, per stomaci forti"}
   ],
   "fonti": [
-    "https://www.dituttounpop.it/guida-tv-lunedi-14-dicembre-2026-cosa-vedere-stasera-in-tv/",
-    "https://www.mymovies.it/cinemanews/2026/197761/",
-    "https://cpop.it/notizie/sport-in-tv-oggi-lunedi-14-dicembre-2026-orari-e-canali-di-calcio-basket-e-ciclismo",
-    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-lunedi-14-dicembre-posticipi-serie-a-e-c-premier-league-e-basket-984271",
-    "https://editorial.rottentomatoes.com/guide/movies-100-percent-score-rotten-tomatoes/",
-    "https://editorial.rottentomatoes.com/guide/best-movies-of-all-time/",
-    "https://editorial.rottentomatoes.com/guide/all-mission-impossible-movies-ranked/",
-    "https://www.rottentomatoes.com/m/elf",
-    "https://www.rottentomatoes.com/m/sherlock_holmes_2009"
+    "https://www.dituttounpop.it/guida-tv-martedi-15-dicembre-2026-cosa-ce-da-vedere-stasera-in-tv/",
+    "https://www.maridacaterini.it/programmazione-tv/499354-stasera-in-tv-15-dicembre-2026-programmi-film.html",
+    "https://cpop.it/notizie/guida-tv-martedi-15-dicembre-2026-cosa-vedere-stasera-in-tv",
+    "https://www.mymovies.it/cinemanews/2026/197769/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-martedi-15-dicembre-2026-orari-e-canali-di-calcio-basket-e-ciclismo",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-martedi-15-dicembre-basket-e-coppa-italia-984411",
+    "https://cpop.it/notizie/dove-vedere-bologna-palermo-stasera-15-dicembre-orario-canale-e-streaming-di-coppa-italia",
+    "https://cpop.it/notizie/dove-vedere-saragozza-barcellona-oggi-15-dicembre-orario-tv-e-streaming-di-copa-del-rey",
+    "https://cpop.it/notizie/dove-vedere-eros-ramazzotti-una-storia-importante-stasera-orario-canale-e-streaming-del-concerto",
+    "https://editorial.rottentomatoes.com/guide/action-comedies/",
+    "https://www.rottentomatoes.com/m/the_suicide_squad",
+    "https://www.rottentomatoes.com/m/hit_man_2023",
+    "https://www.rottentomatoes.com/m/cinema_paradiso",
+    "https://www.rottentomatoes.com/m/day_of_the_jackal",
+    "https://www.rottentomatoes.com/m/bones_and_all"
   ]
 }
