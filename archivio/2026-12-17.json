@@ -1,0 +1,38 @@
+{
+  "giorno": "2026-12-17",
+  "generato": "2026-12-17T08:55:00+01:00",
+  "titolo": "L'Atalanta si gioca gli ottavi di Conference, poi Le Iene e Piazzapulita",
+  "in_evidenza": [
+    {"ora": "21:00", "canale": "Sky Sport Uno / NOW", "titolo": "Conference League: Atalanta – Mjällby", "tipo": "partita", "nota": "Ultima giornata: in palio la qualificazione diretta agli ottavi"},
+    {"ora": "21:00", "canale": "DAZN", "titolo": "Copa del Rey: Real Avila – Real Madrid", "tipo": "partita", "nota": "Sedicesimi di finale"},
+    {"ora": "21:15", "canale": "Italia 1", "titolo": "Le Iene", "tipo": "inchiesta", "nota": "Reportage e inchieste con Veronica Gentili"},
+    {"ora": "21:15", "canale": "La7", "titolo": "Piazzapulita", "tipo": "inchiesta", "nota": "Corrado Formigli, speciale «Per chi suona la campana»"},
+    {"ora": "21:15", "canale": "Rai 3", "titolo": "Splendida Cornice", "tipo": "show", "nota": "Geppi Cucciari tra cultura, spettacolo e interviste"}
+  ],
+  "cult": [
+    {"titolo": "Guardiani della Galassia", "anno": 2014, "rt": 91, "nota": "Canaglie spaziali, battute e colonna sonora anni Settanta"},
+    {"titolo": "Palm Springs – Vivi come se non ci fosse un domani", "anno": 2020, "rt": 95, "nota": "Due invitati a nozze bloccati nello stesso giorno"},
+    {"titolo": "Sopravvissuto – The Martian", "anno": 2015, "rt": 91, "nota": "Matt Damon solo su Marte, tra ingegno e patate"}
+  ],
+  "film_gratis": [
+    {"ora": "21:10", "canale": "20", "titolo": "The Lost City", "anno": 2022, "rt": 78, "nota": "Sandra Bullock e Channing Tatum: avventura e risate nella giungla"},
+    {"ora": "21:15", "canale": "Iris", "titolo": "La guerra dei mondi", "anno": 2005, "rt": 76, "nota": "Spielberg e Tom Cruise in fuga dall'invasione aliena"},
+    {"ora": "23:15", "canale": "La7", "titolo": "The Manchurian Candidate", "anno": 2004, "rt": 79, "nota": "Denzel Washington in un thriller politico di Jonathan Demme"},
+    {"ora": "23:40", "canale": "Iris", "titolo": "Minority Report", "anno": 2002, "rt": 89, "nota": "Spielberg e Cruise: i delitti si puniscono prima che accadano"}
+  ],
+  "fonti": [
+    "https://cpop.it/notizie/guida-tv-giovedi-17-dicembre-2026-cosa-vedere-stasera-in-tv",
+    "https://www.dituttounpop.it/guida-tv-giovedi-17-dicembre-2026-cosa-vedere-stasera-in-tv/",
+    "https://www.maridacaterini.it/programmazione-tv/499392-stasera-in-tv-17-dicembre-2026-programmi-film.html",
+    "https://www.mymovies.it/cinemanews/2026/197771/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-giovedi-17-dicembre-2026-orari-e-canali-di-calcio-basket-e-volley",
+    "https://cpop.it/notizie/dove-vedere-atalanta-mjallby-oggi-orario-canali-tv-e-streaming-della-conference-league",
+    "https://www.rottentomatoes.com/m/guardians_of_the_galaxy",
+    "https://www.rottentomatoes.com/m/palm_springs_2020",
+    "https://www.rottentomatoes.com/m/the_martian",
+    "https://www.rottentomatoes.com/m/the_lost_city",
+    "https://rottentomatoes.com/m/war_of_the_worlds",
+    "https://rottentomatoes.com/m/manchurian_candidate",
+    "https://www.rottentomatoes.com/m/minority_report"
+  ]
+}
