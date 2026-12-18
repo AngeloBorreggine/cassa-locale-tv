@@ -1,38 +1,36 @@
 {
-  "giorno": "2026-12-17",
-  "generato": "2026-12-17T08:55:00+01:00",
-  "titolo": "L'Atalanta si gioca gli ottavi di Conference, poi Le Iene e Piazzapulita",
+  "giorno": "2026-12-18",
+  "generato": "2026-12-18T09:05:00+01:00",
+  "titolo": "Lecce–Inter chiude il venerdì di Serie A, poi Quarto Grado e Propaganda Live",
   "in_evidenza": [
-    {"ora": "21:00", "canale": "Sky Sport Uno / NOW", "titolo": "Conference League: Atalanta – Mjällby", "tipo": "partita", "nota": "Ultima giornata: in palio la qualificazione diretta agli ottavi"},
-    {"ora": "21:00", "canale": "DAZN", "titolo": "Copa del Rey: Real Avila – Real Madrid", "tipo": "partita", "nota": "Sedicesimi di finale"},
-    {"ora": "21:15", "canale": "Italia 1", "titolo": "Le Iene", "tipo": "inchiesta", "nota": "Reportage e inchieste con Veronica Gentili"},
-    {"ora": "21:15", "canale": "La7", "titolo": "Piazzapulita", "tipo": "inchiesta", "nota": "Corrado Formigli, speciale «Per chi suona la campana»"},
-    {"ora": "21:15", "canale": "Rai 3", "titolo": "Splendida Cornice", "tipo": "show", "nota": "Geppi Cucciari tra cultura, spettacolo e interviste"}
+    {"ora": "20:45", "canale": "DAZN", "titolo": "Serie A: Lecce – Inter", "tipo": "partita", "nota": "16ª giornata: l'Inter insegue la Lazio capolista"},
+    {"ora": "20:25", "canale": "Sky Sport Arena / NOW", "titolo": "Bundesliga: Bayern Monaco – Werder Brema", "tipo": "partita", "nota": "Anticipo del venerdì in Germania"},
+    {"ora": "20:40", "canale": "Sky Sport Basket / NOW", "titolo": "Eurolega: Barcellona – Virtus Bologna", "tipo": "sport", "nota": "La Virtus in trasferta al Palau"},
+    {"ora": "21:32", "canale": "Rete 4", "titolo": "Quarto Grado", "tipo": "inchiesta", "nota": "Nuzzi e Viero sui casi di cronaca nera"},
+    {"ora": "21:15", "canale": "La7", "titolo": "Propaganda Live", "tipo": "show", "nota": "Diego Bianchi: selezione tra satira, reportage e interviste"}
   ],
   "cult": [
-    {"titolo": "Guardiani della Galassia", "anno": 2014, "rt": 91, "nota": "Canaglie spaziali, battute e colonna sonora anni Settanta"},
-    {"titolo": "Palm Springs – Vivi come se non ci fosse un domani", "anno": 2020, "rt": 95, "nota": "Due invitati a nozze bloccati nello stesso giorno"},
-    {"titolo": "Sopravvissuto – The Martian", "anno": 2015, "rt": 91, "nota": "Matt Damon solo su Marte, tra ingegno e patate"}
+    {"titolo": "Logan – The Wolverine", "anno": 2017, "rt": 93, "nota": "Hugh Jackman, ultimo viaggio crepuscolare di Wolverine"},
+    {"titolo": "L'aereo più pazzo del mondo", "anno": 1980, "rt": 97, "nota": "Parodia catastrofica a raffica di gag, con Leslie Nielsen"},
+    {"titolo": "Jurassic Park", "anno": 1993, "rt": 91, "nota": "Spielberg riporta in vita i dinosauri, e scappano"}
   ],
   "film_gratis": [
-    {"ora": "21:10", "canale": "20", "titolo": "The Lost City", "anno": 2022, "rt": 78, "nota": "Sandra Bullock e Channing Tatum: avventura e risate nella giungla"},
-    {"ora": "21:15", "canale": "Iris", "titolo": "La guerra dei mondi", "anno": 2005, "rt": 76, "nota": "Spielberg e Tom Cruise in fuga dall'invasione aliena"},
-    {"ora": "23:15", "canale": "La7", "titolo": "The Manchurian Candidate", "anno": 2004, "rt": 79, "nota": "Denzel Washington in un thriller politico di Jonathan Demme"},
-    {"ora": "23:40", "canale": "Iris", "titolo": "Minority Report", "anno": 2002, "rt": 89, "nota": "Spielberg e Cruise: i delitti si puniscono prima che accadano"}
+    {"ora": "21:12", "canale": "Iris", "titolo": "Lo squalo", "anno": 1975, "rt": 97, "nota": "Il capolavoro di Spielberg: imperdibile anche alla decima visione"},
+    {"ora": "21:10", "canale": "Rai Movie", "titolo": "Million Dollar Baby", "anno": 2004, "rt": 90, "nota": "Eastwood, Swank e Freeman: dramma pugilistico da Oscar"},
+    {"ora": "21:40", "canale": "TV8", "titolo": "Jumanji – The Next Level", "anno": 2019, "rt": 71, "nota": "Johnson, Black e Hart: avventura leggera e divertente"},
+    {"ora": "21:06", "canale": "20", "titolo": "The Bourne Legacy", "anno": 2012, "rt": 56, "nota": "Jeremy Renner nello spin-off d'azione, senza Bourne"}
   ],
   "fonti": [
-    "https://cpop.it/notizie/guida-tv-giovedi-17-dicembre-2026-cosa-vedere-stasera-in-tv",
-    "https://www.dituttounpop.it/guida-tv-giovedi-17-dicembre-2026-cosa-vedere-stasera-in-tv/",
-    "https://www.maridacaterini.it/programmazione-tv/499392-stasera-in-tv-17-dicembre-2026-programmi-film.html",
-    "https://www.mymovies.it/cinemanews/2026/197771/",
-    "https://cpop.it/notizie/sport-in-tv-oggi-giovedi-17-dicembre-2026-orari-e-canali-di-calcio-basket-e-volley",
-    "https://cpop.it/notizie/dove-vedere-atalanta-mjallby-oggi-orario-canali-tv-e-streaming-della-conference-league",
-    "https://www.rottentomatoes.com/m/guardians_of_the_galaxy",
-    "https://www.rottentomatoes.com/m/palm_springs_2020",
-    "https://www.rottentomatoes.com/m/the_martian",
-    "https://www.rottentomatoes.com/m/the_lost_city",
-    "https://rottentomatoes.com/m/war_of_the_worlds",
-    "https://rottentomatoes.com/m/manchurian_candidate",
-    "https://www.rottentomatoes.com/m/minority_report"
+    "https://www.maridacaterini.it/programmazione-tv/499438-stasera-in-tv-18-dicembre-2026-programmi-film.html",
+    "https://www.dituttounpop.it/guida-tv-venerdi-18-dicembre-2026-cosa-vedere-stasera-in-tv/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-venerdi-18-dicembre-2026-orari-e-canali-di-calcio-basket-e-ciclismo",
+    "https://www.virgilio.it/sport/serie-a-le-partite-di-oggi-dove-vedere-frosinone-lazio-984704",
+    "https://www.rottentomatoes.com/m/logan_2017",
+    "https://www.rottentomatoes.com/m/airplane",
+    "https://www.rottentomatoes.com/m/jurassic_park",
+    "https://www.rottentomatoes.com/m/jaws",
+    "https://www.rottentomatoes.com/m/million_dollar_baby",
+    "https://www.rottentomatoes.com/m/jumanji_the_next_level",
+    "https://www.rottentomatoes.com/m/the_bourne_legacy"
   ]
 }
