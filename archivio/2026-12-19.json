@@ -1,0 +1,34 @@
+{
+  "giorno": "2026-12-19",
+  "generato": "2026-12-19T09:10:00+01:00",
+  "titolo": "Roma–Juventus all'Olimpico, poi le finali di Ballando e Il Volo",
+  "in_evidenza": [
+    {"ora": "20:45", "canale": "Sky Sport Uno / DAZN / NOW", "titolo": "Serie A: Roma – Juventus", "tipo": "partita", "nota": "16ª giornata: Roma quarta, Juve settima, entrambe reduci da ko"},
+    {"ora": "21:00", "canale": "DAZN", "titolo": "Liga: Barcellona – Real Sociedad", "tipo": "partita", "nota": "Il Barça in casa nel sabato sera spagnolo"},
+    {"ora": "21:30", "canale": "Rai 1", "titolo": "Ballando con le stelle – Finale", "tipo": "show", "nota": "Milly Carlucci incorona i vincitori dell'edizione"},
+    {"ora": "21:20", "canale": "Canale 5", "titolo": "Il Volo – Uno per tutti (finale)", "tipo": "show", "nota": "Ultima serata musicale da Palazzo Te, Mantova"},
+    {"ora": "21:30", "canale": "Rai 3", "titolo": "Mappe corsare", "tipo": "inchiesta", "nota": "Approfondimento di Duilio Giammaria"}
+  ],
+  "cult": [
+    {"titolo": "Terminator", "anno": 1984, "rt": 90, "nota": "Cameron e Schwarzenegger: il cyborg dal futuro che non si ferma"},
+    {"titolo": "La città incantata", "anno": 2001, "rt": 96, "nota": "Miyazaki da Oscar: Chihiro nel mondo degli spiriti"},
+    {"titolo": "Fargo", "anno": 1996, "rt": 95, "nota": "Coen: rapimento maldestro nella neve del Minnesota"}
+  ],
+  "film_gratis": [
+    {"ora": "21:08", "canale": "Twentyseven", "titolo": "Spartacus", "anno": 1960, "rt": 90, "nota": "Kubrick e Kirk Douglas: il kolossal della rivolta degli schiavi"},
+    {"ora": "21:15", "canale": "La7", "titolo": "Fury", "anno": 2014, "rt": 75, "nota": "Brad Pitt su un carro armato nel '45: guerra cruda"},
+    {"ora": "21:20", "canale": "Cielo", "titolo": "Karate Kid – Per vincere domani", "anno": 1984, "rt": 81, "nota": "Ralph Macchio e il maestro Miyagi: classico anni Ottanta"},
+    {"ora": "21:14", "canale": "Iris", "titolo": "The Terminal", "anno": 2004, "nota": "Spielberg e Tom Hanks bloccato in aeroporto: commedia gentile"}
+  ],
+  "fonti": [
+    "https://www.maridacaterini.it/programmazione-tv/499454-stasera-in-tv-19-dicembre-2026-programmi-film.html",
+    "https://www.dituttounpop.it/guida-tv-sabato-19-dicembre-2026-cosa-vedere-stasera-in-tv/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-sabato-19-dicembre-2026-orari-e-canali-di-calcio-motori-e-volley",
+    "https://cpop.it/notizie/dove-vedere-roma-juventus-stasera-19-dicembre-2026-orario-canali-tv-e-streaming",
+    "https://editorial.rottentomatoes.com/guide/best-1984-movies/",
+    "https://editorial.rottentomatoes.com/guide/all-hayao-miyazaki-movies-ranked-by-tomatometer/",
+    "https://editorial.rottentomatoes.com/guide/fargo-movie-seasons-ranked/",
+    "https://www.rottentomatoes.com/m/1019544-spartacus",
+    "https://editorial.rottentomatoes.com/guide/all-brad-pitt-movies-ranked-by-tomatometer/"
+  ]
+}
