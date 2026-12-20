@@ -1,34 +1,36 @@
 {
-  "giorno": "2026-12-19",
-  "generato": "2026-12-19T09:10:00+01:00",
-  "titolo": "Roma–Juventus all'Olimpico, poi le finali di Ballando e Il Volo",
+  "giorno": "2026-12-20",
+  "generato": "2026-12-20T09:05:00+01:00",
+  "titolo": "Atalanta–Napoli a Bergamo, il Real a La Coruña e Report su Rai 3",
   "in_evidenza": [
-    {"ora": "20:45", "canale": "Sky Sport Uno / DAZN / NOW", "titolo": "Serie A: Roma – Juventus", "tipo": "partita", "nota": "16ª giornata: Roma quarta, Juve settima, entrambe reduci da ko"},
-    {"ora": "21:00", "canale": "DAZN", "titolo": "Liga: Barcellona – Real Sociedad", "tipo": "partita", "nota": "Il Barça in casa nel sabato sera spagnolo"},
-    {"ora": "21:30", "canale": "Rai 1", "titolo": "Ballando con le stelle – Finale", "tipo": "show", "nota": "Milly Carlucci incorona i vincitori dell'edizione"},
-    {"ora": "21:20", "canale": "Canale 5", "titolo": "Il Volo – Uno per tutti (finale)", "tipo": "show", "nota": "Ultima serata musicale da Palazzo Te, Mantova"},
-    {"ora": "21:30", "canale": "Rai 3", "titolo": "Mappe corsare", "tipo": "inchiesta", "nota": "Approfondimento di Duilio Giammaria"}
+    {"ora": "20:45", "canale": "DAZN", "titolo": "Serie A: Atalanta – Napoli", "tipo": "partita", "nota": "16ª giornata, big match della domenica sera a Bergamo"},
+    {"ora": "21:00", "canale": "DAZN", "titolo": "Liga: Deportivo La Coruña – Real Madrid", "tipo": "partita", "nota": "Il Real in trasferta al Riazor"},
+    {"ora": "21:00", "canale": "Rai 3", "titolo": "Report", "tipo": "inchiesta", "nota": "Ranucci: petrolio in Basilicata e Garante della privacy"},
+    {"ora": "20:00", "canale": "Nove", "titolo": "Che tempo che fa", "tipo": "show", "nota": "Fabio Fazio con Luciana Littizzetto e ospiti"},
+    {"ora": "21:30", "canale": "Rai 1", "titolo": "In (p)arte Mogol", "tipo": "show", "nota": "Documentario di Alex Infascelli sulla carriera di Mogol"}
   ],
   "cult": [
-    {"titolo": "Terminator", "anno": 1984, "rt": 90, "nota": "Cameron e Schwarzenegger: il cyborg dal futuro che non si ferma"},
-    {"titolo": "La città incantata", "anno": 2001, "rt": 96, "nota": "Miyazaki da Oscar: Chihiro nel mondo degli spiriti"},
-    {"titolo": "Fargo", "anno": 1996, "rt": 95, "nota": "Coen: rapimento maldestro nella neve del Minnesota"}
+    {"titolo": "Interceptor – Il guerriero della strada", "anno": 1981, "rt": 93, "nota": "Mad Max 2: inseguimenti nel deserto post-apocalittico di Miller"},
+    {"titolo": "Mission: Impossible – Protocollo fantasma", "anno": 2011, "rt": 93, "nota": "Tom Cruise appeso al Burj Khalifa: azione pura"},
+    {"titolo": "Klaus – I segreti del Natale", "anno": 2019, "rt": 95, "nota": "Animazione natalizia: un postino svogliato inventa Babbo Natale"}
   ],
   "film_gratis": [
-    {"ora": "21:08", "canale": "Twentyseven", "titolo": "Spartacus", "anno": 1960, "rt": 90, "nota": "Kubrick e Kirk Douglas: il kolossal della rivolta degli schiavi"},
-    {"ora": "21:15", "canale": "La7", "titolo": "Fury", "anno": 2014, "rt": 75, "nota": "Brad Pitt su un carro armato nel '45: guerra cruda"},
-    {"ora": "21:20", "canale": "Cielo", "titolo": "Karate Kid – Per vincere domani", "anno": 1984, "rt": 81, "nota": "Ralph Macchio e il maestro Miyagi: classico anni Ottanta"},
-    {"ora": "21:14", "canale": "Iris", "titolo": "The Terminal", "anno": 2004, "nota": "Spielberg e Tom Hanks bloccato in aeroporto: commedia gentile"}
+    {"ora": "21:10", "canale": "20 Mediaset", "titolo": "Bumblebee", "anno": 2018, "rt": 91, "nota": "Il Transformer più simpatico, con Hailee Steinfeld: sorprendente"},
+    {"ora": "21:20", "canale": "La7", "titolo": "Il verdetto", "anno": 1982, "rt": 87, "nota": "Sidney Lumet e Paul Newman avvocato in cerca di riscatto"},
+    {"ora": "21:10", "canale": "Rai Movie", "titolo": "Gli uomini preferiscono le bionde", "anno": 1953, "rt": 88, "nota": "Hawks, Marilyn Monroe e Jane Russell: musical frizzante"},
+    {"ora": "21:07", "canale": "Twentyseven", "titolo": "La morte ti fa bella", "anno": 1992, "nota": "Zemeckis, Streep e Hawn: commedia nera sull'eterna giovinezza"}
   ],
   "fonti": [
-    "https://www.maridacaterini.it/programmazione-tv/499454-stasera-in-tv-19-dicembre-2026-programmi-film.html",
-    "https://www.dituttounpop.it/guida-tv-sabato-19-dicembre-2026-cosa-vedere-stasera-in-tv/",
-    "https://cpop.it/notizie/sport-in-tv-oggi-sabato-19-dicembre-2026-orari-e-canali-di-calcio-motori-e-volley",
-    "https://cpop.it/notizie/dove-vedere-roma-juventus-stasera-19-dicembre-2026-orario-canali-tv-e-streaming",
-    "https://editorial.rottentomatoes.com/guide/best-1984-movies/",
-    "https://editorial.rottentomatoes.com/guide/all-hayao-miyazaki-movies-ranked-by-tomatometer/",
-    "https://editorial.rottentomatoes.com/guide/fargo-movie-seasons-ranked/",
-    "https://www.rottentomatoes.com/m/1019544-spartacus",
-    "https://editorial.rottentomatoes.com/guide/all-brad-pitt-movies-ranked-by-tomatometer/"
+    "https://www.maridacaterini.it/programmazione-tv/499468-stasera-in-tv-20-dicembre-2026-programmi-film.html",
+    "https://cpop.it/notizie/guida-tv-domenica-20-dicembre-2026-cosa-vedere-stasera-in-tv",
+    "https://cpop.it/notizie/sport-in-tv-oggi-domenica-20-dicembre-2026-orari-e-canali-di-calcio-basket-e-volley",
+    "https://cpop.it/notizie/dove-vedere-atalanta-napoli-stasera-orario-canale-tv-e-streaming-del-20-dicembre-2026",
+    "https://www.mymovies.it/cinemanews/2026/197808/",
+    "https://www.rottentomatoes.com/m/mad_max_2_the_road_warrior",
+    "https://www.rottentomatoes.com/m/mission_impossible_ghost_protocol",
+    "https://www.rottentomatoes.com/m/klaus",
+    "https://www.rottentomatoes.com/m/bumblebee",
+    "https://www.rottentomatoes.com/m/verdict",
+    "https://www.rottentomatoes.com/m/gentlemen_prefer_blondes"
   ]
 }
