@@ -1,0 +1,38 @@
+{
+  "giorno": "2026-12-21",
+  "generato": "2026-12-21T09:05:00+01:00",
+  "titolo": "Chelsea–Aston Villa, slalom in notturna ad Alta Badia e il caso Mattarella su La7",
+  "in_evidenza": [
+    {"ora": "21:00", "canale": "Sky Sport Uno / Sky Sport Calcio", "titolo": "Premier League: Chelsea – Aston Villa", "tipo": "partita", "nota": "Posticipo del lunedì a Stamford Bridge"},
+    {"ora": "21:00", "canale": "DAZN", "titolo": "Liga: Athletic Bilbao – Betis", "tipo": "partita", "nota": "Posticipo della Liga al San Mamés"},
+    {"ora": "21:00", "canale": "Rai Sport / Eurosport", "titolo": "Sci alpino: slalom maschile Alta Badia, 2ª manche", "tipo": "sport", "nota": "Coppa del Mondo, seconda manche in notturna"},
+    {"ora": "21:15", "canale": "La7", "titolo": "Magma – Mattarella, il delitto perfetto", "tipo": "inchiesta", "nota": "Documentario sull'omicidio di Piersanti Mattarella del 1980"},
+    {"ora": "21:30", "canale": "TV8", "titolo": "Premio Italiano della Comicità", "tipo": "show", "nota": "Brenda Lodigiani e la Gialappa's Band, prima tv"}
+  ],
+  "cult": [
+    {"titolo": "Mission: Impossible – Rogue Nation", "anno": 2015, "rt": 94, "nota": "Cruise aggrappato all'aereo in decollo e Rebecca Ferguson"},
+    {"titolo": "Il mio vicino Totoro", "anno": 1988, "rt": 94, "nota": "Miyazaki: due sorelle e lo spirito del bosco"},
+    {"titolo": "Scappa – Get Out", "anno": 2017, "rt": 98, "nota": "Jordan Peele: thriller satirico, weekend dai suoceri da incubo"}
+  ],
+  "film_gratis": [
+    {"ora": "21:31", "canale": "Italia 1", "titolo": "Dune", "anno": 2021, "rt": 83, "nota": "Villeneuve e Chalamet: fantascienza epica su Arrakis"},
+    {"ora": "21:15", "canale": "La7 Cinema", "titolo": "Terminator", "anno": 1984, "rt": 90, "nota": "Cameron e Schwarzenegger: il cyborg venuto dal futuro"},
+    {"ora": "21:32", "canale": "Rete 4", "titolo": "The Impossible", "anno": 2012, "rt": 81, "nota": "Bayona, Watts e McGregor nello tsunami del 2004: intenso"},
+    {"ora": "21:12", "canale": "Iris", "titolo": "Sherlock Holmes – Gioco di ombre", "anno": 2011, "nota": "Guy Ritchie, Downey Jr. e Jude Law contro Moriarty"}
+  ],
+  "fonti": [
+    "https://www.maridacaterini.it/programmazione-tv/499532-stasera-in-tv-21-dicembre-2026-programmi-film.html",
+    "https://cpop.it/notizie/guida-tv-lunedi-21-dicembre-2026-cosa-vedere-stasera-in-tv",
+    "https://www.dituttounpop.it/guida-tv-lunedi-21-dicembre-2026-cosa-vedere-stasera-in-tv/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-lunedi-21-dicembre-2026-orari-e-canali-di-calcio-basket-e-ciclismo",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-lunedi-21-dicembre-sci-alpino-e-calcio-primavera-985173",
+    "https://cpop.it/notizie/dove-vedere-lo-slalom-maschile-di-alta-badia-oggi-orari-canale-tv-e-streaming",
+    "https://www.mymovies.it/cinemanews/2026/197809/",
+    "https://www.rottentomatoes.com/m/mission_impossible_rogue_nation",
+    "https://www.rottentomatoes.com/m/my_neighbor_totoro",
+    "https://rottentomatoes.com/m/get_out_2017",
+    "https://www.rottentomatoes.com/m/dune_2021",
+    "https://www.rottentomatoes.com/m/terminator",
+    "https://www.rottentomatoes.com/m/the_impossible_2012"
+  ]
+}
