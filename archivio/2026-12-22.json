@@ -1,0 +1,34 @@
+{
+  "giorno": "2026-12-22",
+  "generato": "2026-12-22T09:05:00+01:00",
+  "titolo": "Finale di Supercoppa Inter–Lazio su Canale 5, Virtus–Real Madrid e slalom in notturna",
+  "in_evidenza": [
+    {"ora": "21:00", "canale": "Canale 5 / Mediaset Infinity", "titolo": "Supercoppa Italiana, finale: Inter – Lazio", "tipo": "partita", "nota": "Finale a San Siro, in chiaro su Canale 5"},
+    {"ora": "20:25", "canale": "Sky Sport Uno / Sky Sport Basket", "titolo": "Eurolega: Virtus Bologna – Real Madrid", "tipo": "sport", "nota": "La Virtus ospita i campioni del Real"},
+    {"ora": "20:30", "canale": "Eurosport / DAZN", "titolo": "Sci alpino: slalom femminile Courchevel, 2ª manche", "tipo": "sport", "nota": "Coppa del Mondo, seconda manche in notturna"},
+    {"ora": "21:15", "canale": "Rai 3", "titolo": "Indovina chi viene a cena", "tipo": "inchiesta", "nota": "Sabrina Giannini su alimentazione e sostenibilità"},
+    {"ora": "21:15", "canale": "La7", "titolo": "2026: The Donald Show", "tipo": "inchiesta", "nota": "Approfondimento sulla politica americana di Trump"}
+  ],
+  "cult": [
+    {"titolo": "Toy Story 3 – La grande fuga", "anno": 2010, "rt": 98, "nota": "Pixar: evasione dall'asilo e finale che commuove tutti"},
+    {"titolo": "Spider-Man 2", "anno": 2004, "rt": 93, "nota": "Raimi: Tobey Maguire contro Doc Ock, sequenza del treno"},
+    {"titolo": "Il silenzio degli innocenti", "anno": 1991, "rt": 95, "nota": "Jodie Foster e Anthony Hopkins: thriller da cinque Oscar"}
+  ],
+  "film_gratis": [
+    {"ora": "21:10", "canale": "20", "titolo": "Il Signore degli Anelli – La Compagnia dell'Anello", "anno": 2001, "rt": 91, "nota": "Peter Jackson: inizia la saga, imperdibile"},
+    {"ora": "21:22", "canale": "Rai 5", "titolo": "Io capitano", "anno": 2023, "nota": "Garrone: viaggio di due ragazzi senegalesi verso l'Europa"},
+    {"ora": "21:10", "canale": "Italia 2", "titolo": "Una notte da leoni", "anno": 2009, "rt": 79, "nota": "Todd Phillips: addio al celibato a Las Vegas, risate garantite"},
+    {"ora": "21:20", "canale": "Cielo", "titolo": "Now You See Me – I maghi del crimine", "anno": 2013, "nota": "Illusionisti rapinatori: intrattenimento leggero e veloce"}
+  ],
+  "fonti": [
+    "https://www.maridacaterini.it/programmazione-tv/499591-stasera-in-tv-22-dicembre-2026-programmi-film.html",
+    "https://www.mymovies.it/cinemanews/2026/197823/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-martedi-22-dicembre-2026-orari-e-canali-di-calcio-basket-e-ciclismo",
+    "https://cpop.it/notizie/dove-vedere-inter-lazio-finale-di-supercoppa-italiana-oggi-22-dicembre-orario-tv-e-streaming",
+    "https://www.rottentomatoes.com/m/the_lord_of_the_rings_the_fellowship_of_the_ring",
+    "https://www.rottentomatoes.com/m/10010667-hangover",
+    "https://rottentomatoes.com/m/toy_story_3",
+    "https://editorial.rottentomatoes.com/guide/best-sequels-of-all-time/",
+    "https://editorial.rottentomatoes.com/guide/every-90s-blockbuster-movie-ranked/"
+  ]
+}
