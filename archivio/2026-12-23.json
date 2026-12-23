@@ -1,0 +1,34 @@
+{
+  "giorno": "2026-12-23",
+  "generato": "2026-12-23T09:05:00+01:00",
+  "titolo": "Olimpia–Paris in Eurolega, slalom 3Tre in notturna e Panariello su Canale 5",
+  "in_evidenza": [
+    {"ora": "20:25", "canale": "Sky Sport Uno / Sky Sport Basket", "titolo": "Eurolega: Olimpia Milano – Paris Basketball", "tipo": "sport", "nota": "L'Armani Milano ospita Paris al Forum"},
+    {"ora": "20:30", "canale": "Eurosport / DAZN", "titolo": "Sci alpino: slalom maschile 3Tre Madonna di Campiglio, 2ª manche", "tipo": "sport", "nota": "Coppa del Mondo, classica 3Tre in notturna"},
+    {"ora": "20:30", "canale": "DAZN", "titolo": "Coppa Italia volley F, quarti: Conegliano – Omag Consolini", "tipo": "sport", "nota": "Imoco Conegliano in campo nei quarti di Coppa"},
+    {"ora": "21:15", "canale": "Rai 3", "titolo": "Chi l'ha visto?", "tipo": "inchiesta", "nota": "Federica Sciarelli, casi di persone scomparse"},
+    {"ora": "21:20", "canale": "Canale 5", "titolo": "Panariello sotto l'albero", "tipo": "show", "nota": "Show natalizio dal Modigliani Forum di Livorno"}
+  ],
+  "cult": [
+    {"titolo": "Casino Royale", "anno": 2006, "rt": 94, "nota": "Daniel Craig debutta come 007: poker, parkour e azione"},
+    {"titolo": "Oceania", "anno": 2016, "rt": 95, "nota": "Disney: Vaiana e Maui per mare, canzoni travolgenti"},
+    {"titolo": "Toy Story 4", "anno": 2019, "rt": 96, "nota": "Woody, Buzz e Forky in viaggio: Pixar ancora brillante"}
+  ],
+  "film_gratis": [
+    {"ora": "21:10", "canale": "20", "titolo": "Il Signore degli Anelli – Le due torri", "anno": 2002, "rt": 95, "nota": "Peter Jackson: Fosso di Helm, battaglia epica"},
+    {"ora": "21:10", "canale": "TV2000", "titolo": "La vita è meravigliosa", "anno": 1946, "rt": 94, "nota": "Capra e James Stewart: il classico di Natale per eccellenza"},
+    {"ora": "21:30", "canale": "Rete 4", "titolo": "Notting Hill", "anno": 1999, "rt": 84, "nota": "Hugh Grant e Julia Roberts, commedia romantica godibile"},
+    {"ora": "21:15", "canale": "Iris", "titolo": "A Beautiful Mind", "anno": 2001, "nota": "Ron Howard e Russell Crowe sul matematico John Nash"}
+  ],
+  "fonti": [
+    "https://www.maridacaterini.it/programmazione-tv/499718-stasera-in-tv-mercoledi-23-dicembre-2026-programmi-film.html",
+    "https://www.mymovies.it/cinemanews/2026/197830/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-mercoledi-23-dicembre-2026-orari-e-canali-di-calcio-basket-e-volley",
+    "https://www.rottentomatoes.com/m/casino_royale",
+    "https://www.rottentomatoes.com/m/moana_2016",
+    "https://www.rottentomatoes.com/m/toy_story_4",
+    "https://www.rottentomatoes.com/m/the_lord_of_the_rings_the_two_towers",
+    "https://www.rottentomatoes.com/m/its_a_wonderful_life",
+    "https://www.rottentomatoes.com/m/notting_hill"
+  ]
+}
