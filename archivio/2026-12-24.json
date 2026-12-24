@@ -1,0 +1,36 @@
+{
+  "giorno": "2026-12-24",
+  "generato": "2026-12-24T09:10:00+01:00",
+  "titolo": "Vigilia di Natale: Jake Paul–Doumbé su DAZN, Il Volo su Canale 5",
+  "in_evidenza": [
+    {"ora": "20:00", "canale": "DAZN (pay-per-view)", "titolo": "Boxe: Jake Paul – Cédric Doumbé, main card", "tipo": "sport", "nota": "Main card a pagamento, main event a fine serata"},
+    {"ora": "20:00", "canale": "Eurosport", "titolo": "Snooker: Shaun Murphy – Wu Yize", "tipo": "sport", "nota": "Snooker internazionale in serata su Eurosport"},
+    {"ora": "21:15", "canale": "Sky Uno", "titolo": "MasterChef Italia 16", "tipo": "show", "nota": "Due nuovi episodi del cooking show"},
+    {"ora": "21:20", "canale": "Canale 5", "titolo": "Il Volo – Christmas Nights", "tipo": "show", "nota": "Concerto natalizio del trio, ospite Mika"}
+  ],
+  "cult": [
+    {"titolo": "Arrival", "anno": 2016, "rt": 94, "nota": "Villeneuve: Amy Adams decifra il linguaggio alieno, fantascienza intelligente"},
+    {"titolo": "Spider-Man: Across the Spider-Verse", "anno": 2023, "rt": 95, "nota": "Miles Morales nel multiverso: animazione spettacolare e frenetica"},
+    {"titolo": "Kiki – Consegne a domicilio", "anno": 1989, "rt": 98, "nota": "Miyazaki: giovane strega postina, poesia e leggerezza Ghibli"}
+  ],
+  "film_gratis": [
+    {"ora": "21:10", "canale": "Rai Movie", "titolo": "Vacanze romane", "anno": 1953, "rt": 97, "nota": "Audrey Hepburn e Gregory Peck in Vespa: classico intramontabile"},
+    {"ora": "21:10", "canale": "20", "titolo": "Il Signore degli Anelli – Il ritorno del re", "anno": 2003, "rt": 94, "nota": "Finale epico della trilogia, 11 Oscar"},
+    {"ora": "21:40", "canale": "TV8", "titolo": "Quattro matrimoni e un funerale", "anno": 1994, "rt": 92, "nota": "Hugh Grant, commedia inglese brillante e romantica"},
+    {"ora": "21:30", "canale": "Italia 1", "titolo": "Una poltrona per due", "anno": 1983, "rt": 86, "nota": "Rito della Vigilia: Eddie Murphy e Dan Aykroyd"}
+  ],
+  "fonti": [
+    "https://www.maridacaterini.it/programmazione-tv/499719-stasera-in-tv-giovedi-24-dicembre-2026-programmi-film.html",
+    "https://www.dituttounpop.it/guida-tv-giovedi-24-dicembre-2026-cosa-vedere-stasera-in-tv/",
+    "https://cpop.it/notizie/guida-tv-giovedi-24-dicembre-2026-cosa-vedere-stasera-in-tv",
+    "https://cpop.it/notizie/sport-in-tv-oggi-giovedi-24-dicembre-2026-orari-e-canali-di-tennis-e-volley",
+    "https://cpop.it/notizie/dove-vedere-jake-paul-cedric-doumbe-oggi-24-dicembre-orario-della-main-card-e-streaming",
+    "https://www.rottentomatoes.com/m/arrival_2016",
+    "https://www.rottentomatoes.com/m/spider_man_across_the_spider_verse",
+    "https://www.rottentomatoes.com/m/kikis_delivery_service",
+    "https://www.rottentomatoes.com/m/roman_holiday",
+    "https://www.rottentomatoes.com/m/the_lord_of_the_rings_the_return_of_the_king",
+    "https://www.rottentomatoes.com/m/four_weddings_and_a_funeral",
+    "https://www.rottentomatoes.com/m/trading_places"
+  ]
+}
