@@ -1,36 +1,36 @@
 {
-  "giorno": "2026-12-24",
-  "generato": "2026-12-24T09:10:00+01:00",
-  "titolo": "Vigilia di Natale: Jake Paul–Doumbé su DAZN, Il Volo su Canale 5",
+  "giorno": "2026-12-25",
+  "generato": "2026-12-25T09:05:00+01:00",
+  "titolo": "Natale: NBA Christmas Day su Sky, NFL su Netflix, Alberto Angela a Palermo",
   "in_evidenza": [
-    {"ora": "20:00", "canale": "DAZN (pay-per-view)", "titolo": "Boxe: Jake Paul – Cédric Doumbé, main card", "tipo": "sport", "nota": "Main card a pagamento, main event a fine serata"},
-    {"ora": "20:00", "canale": "Eurosport", "titolo": "Snooker: Shaun Murphy – Wu Yize", "tipo": "sport", "nota": "Snooker internazionale in serata su Eurosport"},
-    {"ora": "21:15", "canale": "Sky Uno", "titolo": "MasterChef Italia 16", "tipo": "show", "nota": "Due nuovi episodi del cooking show"},
-    {"ora": "21:20", "canale": "Canale 5", "titolo": "Il Volo – Christmas Nights", "tipo": "show", "nota": "Concerto natalizio del trio, ospite Mika"}
+    {"ora": "20:30", "canale": "Sky Sport Uno / Sky Sport Basket", "titolo": "NBA: Boston Celtics – Miami Heat", "tipo": "sport", "nota": "Christmas Day NBA in diretta"},
+    {"ora": "22:30", "canale": "Netflix / NFL Game Pass su DAZN", "titolo": "NFL: Denver Broncos – Buffalo Bills", "tipo": "sport", "nota": "Partita di Natale NFL, prepartita alle 22:00"},
+    {"ora": "23:00", "canale": "Sky Sport Uno / Sky Sport Basket", "titolo": "NBA: Los Angeles Lakers – Philadelphia 76ers", "tipo": "sport", "nota": "Big match natalizio NBA in diretta"},
+    {"ora": "21:30", "canale": "Rai 1", "titolo": "Stanotte a Palermo", "tipo": "show", "nota": "Speciale di Natale con Alberto Angela"},
+    {"ora": "21:30", "canale": "Nove", "titolo": "Fratelli di Crozza", "tipo": "show", "nota": "Satira di Maurizio Crozza in prima serata"}
   ],
   "cult": [
-    {"titolo": "Arrival", "anno": 2016, "rt": 94, "nota": "Villeneuve: Amy Adams decifra il linguaggio alieno, fantascienza intelligente"},
-    {"titolo": "Spider-Man: Across the Spider-Verse", "anno": 2023, "rt": 95, "nota": "Miles Morales nel multiverso: animazione spettacolare e frenetica"},
-    {"titolo": "Kiki – Consegne a domicilio", "anno": 1989, "rt": 98, "nota": "Miyazaki: giovane strega postina, poesia e leggerezza Ghibli"}
+    {"titolo": "Selvaggi in fuga", "anno": 2016, "rt": 97, "nota": "Taika Waititi: fuga nella boscaglia neozelandese, comicità tenera"},
+    {"titolo": "Fantastic Mr. Fox", "anno": 2009, "rt": 93, "nota": "Wes Anderson in stop-motion: volpe ladra contro tre allevatori"},
+    {"titolo": "L'Impero colpisce ancora", "anno": 1980, "rt": 93, "nota": "Star Wars al suo apice: Hoth, Yoda e la rivelazione"}
   ],
   "film_gratis": [
-    {"ora": "21:10", "canale": "Rai Movie", "titolo": "Vacanze romane", "anno": 1953, "rt": 97, "nota": "Audrey Hepburn e Gregory Peck in Vespa: classico intramontabile"},
-    {"ora": "21:10", "canale": "20", "titolo": "Il Signore degli Anelli – Il ritorno del re", "anno": 2003, "rt": 94, "nota": "Finale epico della trilogia, 11 Oscar"},
-    {"ora": "21:40", "canale": "TV8", "titolo": "Quattro matrimoni e un funerale", "anno": 1994, "rt": 92, "nota": "Hugh Grant, commedia inglese brillante e romantica"},
-    {"ora": "21:30", "canale": "Italia 1", "titolo": "Una poltrona per due", "anno": 1983, "rt": 86, "nota": "Rito della Vigilia: Eddie Murphy e Dan Aykroyd"}
+    {"ora": "21:25", "canale": "Rai 3", "titolo": "Flow – Un mondo da salvare", "anno": 2024, "rt": 97, "nota": "Oscar all'animazione: gatto e animali sopravvivono al diluvio"},
+    {"ora": "21:25", "canale": "Italia 1", "titolo": "Harry Potter e i Doni della Morte – Parte 2", "anno": 2011, "rt": 96, "nota": "Battaglia di Hogwarts, finale della saga"},
+    {"ora": "21:30", "canale": "Rete 4", "titolo": "Non ci resta che piangere", "anno": 1984, "nota": "Troisi e Benigni nel Quattrocento: comicità irresistibile"},
+    {"ora": "21:05", "canale": "La7", "titolo": "Parenti serpenti", "anno": 1992, "nota": "Monicelli: Natale in famiglia, commedia nerissima"}
   ],
   "fonti": [
-    "https://www.maridacaterini.it/programmazione-tv/499719-stasera-in-tv-giovedi-24-dicembre-2026-programmi-film.html",
-    "https://www.dituttounpop.it/guida-tv-giovedi-24-dicembre-2026-cosa-vedere-stasera-in-tv/",
-    "https://cpop.it/notizie/guida-tv-giovedi-24-dicembre-2026-cosa-vedere-stasera-in-tv",
-    "https://cpop.it/notizie/sport-in-tv-oggi-giovedi-24-dicembre-2026-orari-e-canali-di-tennis-e-volley",
-    "https://cpop.it/notizie/dove-vedere-jake-paul-cedric-doumbe-oggi-24-dicembre-orario-della-main-card-e-streaming",
-    "https://www.rottentomatoes.com/m/arrival_2016",
-    "https://www.rottentomatoes.com/m/spider_man_across_the_spider_verse",
-    "https://www.rottentomatoes.com/m/kikis_delivery_service",
-    "https://www.rottentomatoes.com/m/roman_holiday",
-    "https://www.rottentomatoes.com/m/the_lord_of_the_rings_the_return_of_the_king",
-    "https://www.rottentomatoes.com/m/four_weddings_and_a_funeral",
-    "https://www.rottentomatoes.com/m/trading_places"
+    "https://www.maridacaterini.it/programmazione-tv/499720-stasera-in-tv-venerdi-25-dicembre-2026-programmi-film.html",
+    "https://www.dituttounpop.it/guida-tv-venerdi-25-dicembre-2026-cosa-vedere-in-tv-a-natale/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-venerdi-25-dicembre-2026-orari-e-canali-di-calcio-tennis-e-basket",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-venerdi-25-dicembre-basket-a-tutte-le-ore-alle-20-30-nba-con-boston-miami-985719",
+    "https://cpop.it/notizie/dove-vedere-denver-broncos-buffalo-bills-oggi-orario-e-streaming-nfl-di-natale",
+    "https://cpop.it/notizie/flow-un-mondo-da-salvare-il-film-stasera-in-tv-su-rai-3-trama-cast-e-streaming",
+    "https://www.rottentomatoes.com/m/hunt_for_the_wilderpeople",
+    "https://www.rottentomatoes.com/m/1197696-fantastic_mr_fox",
+    "https://www.rottentomatoes.com/m/star_wars_episode_v_the_empire_strikes_back",
+    "https://www.rottentomatoes.com/m/flow_2024",
+    "https://www.rottentomatoes.com/m/harry_potter_and_the_deathly_hallows_part_2"
   ]
 }
