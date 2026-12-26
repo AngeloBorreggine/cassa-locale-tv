@@ -1,0 +1,37 @@
+{
+  "giorno": "2026-12-26",
+  "generato": "2026-12-26T09:05:00+01:00",
+  "titolo": "Santo Stefano: Newcastle–City su Sky, Virtus–Tortona, Belve e Il Volo",
+  "in_evidenza": [
+    {"ora": "21:00", "canale": "Sky Sport Calcio / NOW", "titolo": "Premier League: Newcastle – Manchester City", "tipo": "partita", "nota": "Boxing Day, big match della serata in diretta"},
+    {"ora": "20:00", "canale": "Sky Sport Uno / Sky Sport Basket", "titolo": "Basket Serie A: Virtus Bologna – Derthona Tortona", "tipo": "sport", "nota": "Lega Basket di Santo Stefano in diretta"},
+    {"ora": "22:30", "canale": "DAZN", "titolo": "NFL: Cincinnati Bengals – Indianapolis Colts", "tipo": "sport", "nota": "Football americano del sabato in diretta"},
+    {"ora": "21:30", "canale": "Rai 2", "titolo": "Belve – Il meglio", "tipo": "show", "nota": "Le interviste più taglienti di Francesca Fagnani"},
+    {"ora": "21:20", "canale": "Canale 5", "titolo": "Il Volo – Uno per tutti", "tipo": "show", "nota": "Serata musicale con duetti e ospiti"}
+  ],
+  "cult": [
+    {"titolo": "Monsters & Co.", "anno": 2001, "rt": 96, "nota": "Pixar: mostri spaventa-bambini alle prese con una bimba"},
+    {"titolo": "WALL•E", "anno": 2008, "rt": 95, "nota": "Robottino solitario sulla Terra abbandonata, poesia Pixar"},
+    {"titolo": "Prima di mezzanotte", "anno": 1988, "rt": 95, "nota": "De Niro e Grodin: cacciatore di taglie e contabile in fuga"}
+  ],
+  "film_gratis": [
+    {"ora": "21:30", "canale": "Italia 1", "titolo": "La fabbrica di cioccolato", "anno": 2005, "rt": 83, "nota": "Tim Burton e Johnny Depp, Willy Wonka visionario"},
+    {"ora": "21:20", "canale": "La7", "titolo": "Piume di struzzo", "anno": 1996, "rt": 87, "nota": "Robin Williams e Nathan Lane, commedia degli equivoci brillante"},
+    {"ora": "23:30", "canale": "La7", "titolo": "A qualcuno piace caldo", "anno": 1959, "rt": 95, "nota": "Billy Wilder, Marilyn e travestimenti: capolavoro comico"},
+    {"ora": "21:20", "canale": "Rai 4", "titolo": "Fatman", "anno": 2020, "nota": "Mel Gibson Babbo Natale armato contro un killer"}
+  ],
+  "fonti": [
+    "https://www.maridacaterini.it/programmazione-tv/499722-stasera-in-tv-sabato-26-dicembre-2026-programmi-film.html",
+    "https://www.dituttounpop.it/guida-tv-sabato-26-dicembre-2026-cosa-vedere-a-santo-stefano-in-tv/",
+    "https://www.mymovies.it/cinemanews/2026/197847/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-sabato-26-dicembre-2026-orari-e-canali-di-calcio-basket-e-volley",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-sabato-26-dicembre-premier-league-serie-b-e-volley-985744",
+    "https://cpop.it/notizie/dove-vedere-newcastle-manchester-city-oggi-26-dicembre-2026-orario-canali-tv-e-streaming",
+    "https://www.rottentomatoes.com/m/monsters_inc",
+    "https://www.rottentomatoes.com/m/wall_e",
+    "https://www.rottentomatoes.com/m/midnight_run",
+    "https://www.rottentomatoes.com/m/charlie_and_the_chocolate_factory",
+    "https://www.rottentomatoes.com/m/birdcage",
+    "https://www.rottentomatoes.com/m/some_like_it_hot"
+  ]
+}

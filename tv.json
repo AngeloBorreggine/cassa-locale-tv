@@ -1,36 +1,37 @@
 {
-  "giorno": "2026-12-25",
-  "generato": "2026-12-25T09:05:00+01:00",
-  "titolo": "Natale: NBA Christmas Day su Sky, NFL su Netflix, Alberto Angela a Palermo",
+  "giorno": "2026-12-26",
+  "generato": "2026-12-26T09:05:00+01:00",
+  "titolo": "Santo Stefano: Newcastle–City su Sky, Virtus–Tortona, Belve e Il Volo",
   "in_evidenza": [
-    {"ora": "20:30", "canale": "Sky Sport Uno / Sky Sport Basket", "titolo": "NBA: Boston Celtics – Miami Heat", "tipo": "sport", "nota": "Christmas Day NBA in diretta"},
-    {"ora": "22:30", "canale": "Netflix / NFL Game Pass su DAZN", "titolo": "NFL: Denver Broncos – Buffalo Bills", "tipo": "sport", "nota": "Partita di Natale NFL, prepartita alle 22:00"},
-    {"ora": "23:00", "canale": "Sky Sport Uno / Sky Sport Basket", "titolo": "NBA: Los Angeles Lakers – Philadelphia 76ers", "tipo": "sport", "nota": "Big match natalizio NBA in diretta"},
-    {"ora": "21:30", "canale": "Rai 1", "titolo": "Stanotte a Palermo", "tipo": "show", "nota": "Speciale di Natale con Alberto Angela"},
-    {"ora": "21:30", "canale": "Nove", "titolo": "Fratelli di Crozza", "tipo": "show", "nota": "Satira di Maurizio Crozza in prima serata"}
+    {"ora": "21:00", "canale": "Sky Sport Calcio / NOW", "titolo": "Premier League: Newcastle – Manchester City", "tipo": "partita", "nota": "Boxing Day, big match della serata in diretta"},
+    {"ora": "20:00", "canale": "Sky Sport Uno / Sky Sport Basket", "titolo": "Basket Serie A: Virtus Bologna – Derthona Tortona", "tipo": "sport", "nota": "Lega Basket di Santo Stefano in diretta"},
+    {"ora": "22:30", "canale": "DAZN", "titolo": "NFL: Cincinnati Bengals – Indianapolis Colts", "tipo": "sport", "nota": "Football americano del sabato in diretta"},
+    {"ora": "21:30", "canale": "Rai 2", "titolo": "Belve – Il meglio", "tipo": "show", "nota": "Le interviste più taglienti di Francesca Fagnani"},
+    {"ora": "21:20", "canale": "Canale 5", "titolo": "Il Volo – Uno per tutti", "tipo": "show", "nota": "Serata musicale con duetti e ospiti"}
   ],
   "cult": [
-    {"titolo": "Selvaggi in fuga", "anno": 2016, "rt": 97, "nota": "Taika Waititi: fuga nella boscaglia neozelandese, comicità tenera"},
-    {"titolo": "Fantastic Mr. Fox", "anno": 2009, "rt": 93, "nota": "Wes Anderson in stop-motion: volpe ladra contro tre allevatori"},
-    {"titolo": "L'Impero colpisce ancora", "anno": 1980, "rt": 93, "nota": "Star Wars al suo apice: Hoth, Yoda e la rivelazione"}
+    {"titolo": "Monsters & Co.", "anno": 2001, "rt": 96, "nota": "Pixar: mostri spaventa-bambini alle prese con una bimba"},
+    {"titolo": "WALL•E", "anno": 2008, "rt": 95, "nota": "Robottino solitario sulla Terra abbandonata, poesia Pixar"},
+    {"titolo": "Prima di mezzanotte", "anno": 1988, "rt": 95, "nota": "De Niro e Grodin: cacciatore di taglie e contabile in fuga"}
   ],
   "film_gratis": [
-    {"ora": "21:25", "canale": "Rai 3", "titolo": "Flow – Un mondo da salvare", "anno": 2024, "rt": 97, "nota": "Oscar all'animazione: gatto e animali sopravvivono al diluvio"},
-    {"ora": "21:25", "canale": "Italia 1", "titolo": "Harry Potter e i Doni della Morte – Parte 2", "anno": 2011, "rt": 96, "nota": "Battaglia di Hogwarts, finale della saga"},
-    {"ora": "21:30", "canale": "Rete 4", "titolo": "Non ci resta che piangere", "anno": 1984, "nota": "Troisi e Benigni nel Quattrocento: comicità irresistibile"},
-    {"ora": "21:05", "canale": "La7", "titolo": "Parenti serpenti", "anno": 1992, "nota": "Monicelli: Natale in famiglia, commedia nerissima"}
+    {"ora": "21:30", "canale": "Italia 1", "titolo": "La fabbrica di cioccolato", "anno": 2005, "rt": 83, "nota": "Tim Burton e Johnny Depp, Willy Wonka visionario"},
+    {"ora": "21:20", "canale": "La7", "titolo": "Piume di struzzo", "anno": 1996, "rt": 87, "nota": "Robin Williams e Nathan Lane, commedia degli equivoci brillante"},
+    {"ora": "23:30", "canale": "La7", "titolo": "A qualcuno piace caldo", "anno": 1959, "rt": 95, "nota": "Billy Wilder, Marilyn e travestimenti: capolavoro comico"},
+    {"ora": "21:20", "canale": "Rai 4", "titolo": "Fatman", "anno": 2020, "nota": "Mel Gibson Babbo Natale armato contro un killer"}
   ],
   "fonti": [
-    "https://www.maridacaterini.it/programmazione-tv/499720-stasera-in-tv-venerdi-25-dicembre-2026-programmi-film.html",
-    "https://www.dituttounpop.it/guida-tv-venerdi-25-dicembre-2026-cosa-vedere-in-tv-a-natale/",
-    "https://cpop.it/notizie/sport-in-tv-oggi-venerdi-25-dicembre-2026-orari-e-canali-di-calcio-tennis-e-basket",
-    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-venerdi-25-dicembre-basket-a-tutte-le-ore-alle-20-30-nba-con-boston-miami-985719",
-    "https://cpop.it/notizie/dove-vedere-denver-broncos-buffalo-bills-oggi-orario-e-streaming-nfl-di-natale",
-    "https://cpop.it/notizie/flow-un-mondo-da-salvare-il-film-stasera-in-tv-su-rai-3-trama-cast-e-streaming",
-    "https://www.rottentomatoes.com/m/hunt_for_the_wilderpeople",
-    "https://www.rottentomatoes.com/m/1197696-fantastic_mr_fox",
-    "https://www.rottentomatoes.com/m/star_wars_episode_v_the_empire_strikes_back",
-    "https://www.rottentomatoes.com/m/flow_2024",
-    "https://www.rottentomatoes.com/m/harry_potter_and_the_deathly_hallows_part_2"
+    "https://www.maridacaterini.it/programmazione-tv/499722-stasera-in-tv-sabato-26-dicembre-2026-programmi-film.html",
+    "https://www.dituttounpop.it/guida-tv-sabato-26-dicembre-2026-cosa-vedere-a-santo-stefano-in-tv/",
+    "https://www.mymovies.it/cinemanews/2026/197847/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-sabato-26-dicembre-2026-orari-e-canali-di-calcio-basket-e-volley",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-sabato-26-dicembre-premier-league-serie-b-e-volley-985744",
+    "https://cpop.it/notizie/dove-vedere-newcastle-manchester-city-oggi-26-dicembre-2026-orario-canali-tv-e-streaming",
+    "https://www.rottentomatoes.com/m/monsters_inc",
+    "https://www.rottentomatoes.com/m/wall_e",
+    "https://www.rottentomatoes.com/m/midnight_run",
+    "https://www.rottentomatoes.com/m/charlie_and_the_chocolate_factory",
+    "https://www.rottentomatoes.com/m/birdcage",
+    "https://www.rottentomatoes.com/m/some_like_it_hot"
   ]
 }
