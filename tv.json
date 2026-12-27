@@ -1,37 +1,36 @@
 {
-  "giorno": "2026-12-26",
-  "generato": "2026-12-26T09:05:00+01:00",
-  "titolo": "Santo Stefano: Newcastle–City su Sky, Virtus–Tortona, Belve e Il Volo",
+  "giorno": "2026-12-27",
+  "generato": "2026-12-27T09:10:00+01:00",
+  "titolo": "Domenica: Palace–Arsenal su Sky, Clásico di basket su DAZN, Report e Ultimo",
   "in_evidenza": [
-    {"ora": "21:00", "canale": "Sky Sport Calcio / NOW", "titolo": "Premier League: Newcastle – Manchester City", "tipo": "partita", "nota": "Boxing Day, big match della serata in diretta"},
-    {"ora": "20:00", "canale": "Sky Sport Uno / Sky Sport Basket", "titolo": "Basket Serie A: Virtus Bologna – Derthona Tortona", "tipo": "sport", "nota": "Lega Basket di Santo Stefano in diretta"},
-    {"ora": "22:30", "canale": "DAZN", "titolo": "NFL: Cincinnati Bengals – Indianapolis Colts", "tipo": "sport", "nota": "Football americano del sabato in diretta"},
-    {"ora": "21:30", "canale": "Rai 2", "titolo": "Belve – Il meglio", "tipo": "show", "nota": "Le interviste più taglienti di Francesca Fagnani"},
-    {"ora": "21:20", "canale": "Canale 5", "titolo": "Il Volo – Uno per tutti", "tipo": "show", "nota": "Serata musicale con duetti e ospiti"}
+    {"ora": "20:00", "canale": "Sky Sport Uno / Sky Sport Calcio / NOW", "titolo": "Premier League: Crystal Palace – Arsenal", "tipo": "partita", "nota": "Big match domenicale di Premier in diretta"},
+    {"ora": "21:00", "canale": "DAZN", "titolo": "Basket Liga ACB: Barcellona – Real Madrid", "tipo": "sport", "nota": "Il Clásico del basket spagnolo in diretta"},
+    {"ora": "21:30", "canale": "Prime Video", "titolo": "NBA: Houston Rockets – Oklahoma City Thunder", "tipo": "sport", "nota": "Sfida d'alta classifica a Ovest"},
+    {"ora": "20:30", "canale": "Rai 3", "titolo": "Report", "tipo": "inchiesta", "nota": "Le inchieste di Sigfrido Ranucci"},
+    {"ora": "21:30", "canale": "Rai 1", "titolo": "Ultimo – Tutto Live a Tor Vergata", "tipo": "show", "nota": "Il maxi-concerto di Ultimo a Roma"}
   ],
   "cult": [
-    {"titolo": "Monsters & Co.", "anno": 2001, "rt": 96, "nota": "Pixar: mostri spaventa-bambini alle prese con una bimba"},
-    {"titolo": "WALL•E", "anno": 2008, "rt": 95, "nota": "Robottino solitario sulla Terra abbandonata, poesia Pixar"},
-    {"titolo": "Prima di mezzanotte", "anno": 1988, "rt": 95, "nota": "De Niro e Grodin: cacciatore di taglie e contabile in fuga"}
+    {"titolo": "Galaxy Quest", "anno": 1999, "rt": 91, "nota": "Attori di una serie sci-fi scambiati per veri eroi"},
+    {"titolo": "Aladdin", "anno": 1992, "rt": 96, "nota": "Disney scatenato con il Genio di Robin Williams"},
+    {"titolo": "Il mago di Oz", "anno": 1939, "rt": 98, "nota": "Dorothy oltre l'arcobaleno: il classico d'avventura per eccellenza"}
   ],
   "film_gratis": [
-    {"ora": "21:30", "canale": "Italia 1", "titolo": "La fabbrica di cioccolato", "anno": 2005, "rt": 83, "nota": "Tim Burton e Johnny Depp, Willy Wonka visionario"},
-    {"ora": "21:20", "canale": "La7", "titolo": "Piume di struzzo", "anno": 1996, "rt": 87, "nota": "Robin Williams e Nathan Lane, commedia degli equivoci brillante"},
-    {"ora": "23:30", "canale": "La7", "titolo": "A qualcuno piace caldo", "anno": 1959, "rt": 95, "nota": "Billy Wilder, Marilyn e travestimenti: capolavoro comico"},
-    {"ora": "21:20", "canale": "Rai 4", "titolo": "Fatman", "anno": 2020, "nota": "Mel Gibson Babbo Natale armato contro un killer"}
+    {"ora": "21:25", "canale": "La7", "titolo": "Arrival", "anno": 2016, "rt": 94, "nota": "Villeneuve e Amy Adams: fantascienza intelligente e commovente"},
+    {"ora": "21:20", "canale": "Rai 5", "titolo": "La ciociara", "anno": 1960, "rt": 86, "nota": "De Sica e Sophia Loren da Oscar: guerra e dolore"},
+    {"ora": "21:20", "canale": "Rai 4", "titolo": "Till Death", "anno": 2021, "rt": 90, "nota": "Megan Fox ammanettata al marito morto: thriller teso"},
+    {"ora": "21:10", "canale": "Rai Movie", "titolo": "La magnifica preda", "anno": 1954, "nota": "Western con Marilyn Monroe e Robert Mitchum sul fiume"}
   ],
   "fonti": [
-    "https://www.maridacaterini.it/programmazione-tv/499722-stasera-in-tv-sabato-26-dicembre-2026-programmi-film.html",
-    "https://www.dituttounpop.it/guida-tv-sabato-26-dicembre-2026-cosa-vedere-a-santo-stefano-in-tv/",
-    "https://www.mymovies.it/cinemanews/2026/197847/",
-    "https://cpop.it/notizie/sport-in-tv-oggi-sabato-26-dicembre-2026-orari-e-canali-di-calcio-basket-e-volley",
-    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-sabato-26-dicembre-premier-league-serie-b-e-volley-985744",
-    "https://cpop.it/notizie/dove-vedere-newcastle-manchester-city-oggi-26-dicembre-2026-orario-canali-tv-e-streaming",
-    "https://www.rottentomatoes.com/m/monsters_inc",
-    "https://www.rottentomatoes.com/m/wall_e",
-    "https://www.rottentomatoes.com/m/midnight_run",
-    "https://www.rottentomatoes.com/m/charlie_and_the_chocolate_factory",
-    "https://www.rottentomatoes.com/m/birdcage",
-    "https://www.rottentomatoes.com/m/some_like_it_hot"
+    "https://www.maridacaterini.it/programmazione-tv/499724-stasera-in-tv-domenica-27-dicembre-2026-programmi-film.html",
+    "https://www.dituttounpop.it/guida-tv-domenica-27-dicembre-2026-cosa-vedere-stasera-in-tv/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-domenica-27-dicembre-2026-orari-e-canali-di-calcio-basket-e-volley",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-domenica-27-dicembre-serie-b-premier-basket-volley-e-rugby-985782",
+    "https://cpop.it/notizie/dove-vedere-houston-rockets-oklahoma-city-thunder-oggi-27-dicembre-orario-e-streaming-nba",
+    "https://rottentomatoes.com/m/galaxy_quest",
+    "https://www.rottentomatoes.com/m/aladdin_1992",
+    "https://www.rottentomatoes.com/m/the_wizard_of_oz_1939",
+    "https://rottentomatoes.com/m/arrival_2016",
+    "https://rottentomatoes.com/m/two_women",
+    "https://rottentomatoes.com/m/till_death_2021"
   ]
 }
