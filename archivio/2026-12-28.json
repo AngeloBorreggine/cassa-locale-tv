@@ -1,0 +1,36 @@
+{
+  "giorno": "2026-12-28",
+  "generato": "2026-12-28T09:05:00+01:00",
+  "titolo": "Lunedì: Dune – Parte due in chiaro, Porto su DAZN, Le Iene Inside",
+  "in_evidenza": [
+    {"ora": "21:45", "canale": "DAZN", "titolo": "Liga Portugal: Porto – Nacional", "tipo": "partita", "nota": "Il Porto in diretta nel campionato portoghese"},
+    {"ora": "20:00", "canale": "DAZN", "titolo": "Mondiali di freccette (PDC), giorno 15 – sessione serale", "tipo": "sport", "nota": "Ally Pally natalizio: la serata dei darts"},
+    {"ora": "21:14", "canale": "Mediaset Extra", "titolo": "Le Iene presentano: Inside", "tipo": "inchiesta", "nota": "Speciale sull'omicidio di Pierina Paganelli"},
+    {"ora": "21:20", "canale": "Canale 5", "titolo": "Il Club dell'1%", "tipo": "show", "nota": "Game show di logica condotto da Michelle Hunziker"},
+    {"ora": "21:30", "canale": "Rai 2", "titolo": "Hanno ucciso l'Uomo Ragno – La leggendaria storia degli 883", "tipo": "show", "nota": "Gli ultimi due episodi sulla storia degli 883"}
+  ],
+  "cult": [
+    {"titolo": "Il re leone", "anno": 1994, "rt": 92, "nota": "Simba, Mufasa e Scar: il classico Disney della savana"},
+    {"titolo": "District 9", "anno": 2009, "rt": 90, "nota": "Alieni segregati a Johannesburg: fantascienza action e graffiante"},
+    {"titolo": "Kung Fu Hustle", "anno": 2004, "rt": 90, "nota": "Stephen Chow: arti marziali e comicità da cartone animato"}
+  ],
+  "film_gratis": [
+    {"ora": "21:26", "canale": "Italia 1", "titolo": "Dune – Parte due", "anno": 2024, "rt": 92, "nota": "Prima tv in chiaro: Villeneuve epico, Paul tra i Fremen"},
+    {"ora": "21:15", "canale": "La7 Cinema", "titolo": "Edward mani di forbice", "anno": 1990, "rt": 93, "nota": "Favola gotica di Tim Burton con Johnny Depp"},
+    {"ora": "21:23", "canale": "Rai 5", "titolo": "The Old Oak", "anno": 2023, "rt": 82, "nota": "Ken Loach: pub, minatori e rifugiati siriani"},
+    {"ora": "23:00", "canale": "Rai Movie", "titolo": "Giù la testa", "anno": 1971, "nota": "Sergio Leone in seconda serata: rivoluzione e dinamite"}
+  ],
+  "fonti": [
+    "https://www.maridacaterini.it/programmazione-tv/499858-stasera-in-tv-lunedi-28-dicembre-2026-programmi-film.html",
+    "https://www.dituttounpop.it/guida-tv-lunedi-28-dicembre-2026-prima-serata/",
+    "https://www.mymovies.it/cinemanews/2026/197852/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-lunedi-28-dicembre-2026-orari-e-canali-di-calcio-volley-e-ciclismo",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-lunedi-28-dicembre-basket-e-coppa-del-mondo-di-sci-alpino-985867",
+    "https://www.rottentomatoes.com/m/the_lion_king",
+    "https://www.rottentomatoes.com/m/district_9",
+    "https://www.rottentomatoes.com/m/kung_fu_hustle",
+    "https://www.rottentomatoes.com/m/dune_part_two",
+    "https://www.rottentomatoes.com/m/edward_scissorhands",
+    "https://www.rottentomatoes.com/m/the_old_oak"
+  ]
+}
