@@ -1,0 +1,33 @@
+{
+  "giorno": "2026-12-29",
+  "generato": "2026-12-29T09:10:00+01:00",
+  "titolo": "Martedì: doppia Premier su Sky, derby di Lisbona su DAZN, Batman Begins in chiaro",
+  "in_evidenza": [
+    {"ora": "21:15", "canale": "Sky Sport Uno", "titolo": "Premier League: Everton – Manchester City", "tipo": "partita", "nota": "Il City di Guardiola in trasferta a Liverpool"},
+    {"ora": "20:30", "canale": "Sky Sport Calcio", "titolo": "Premier League: Tottenham – Brighton", "tipo": "partita", "nota": "Apre la serata di Premier League"},
+    {"ora": "21:45", "canale": "DAZN", "titolo": "Liga Portugal: Benfica – Sporting Lisbona", "tipo": "partita", "nota": "Il derby di Lisbona in diretta"},
+    {"ora": "21:00", "canale": "Sky Sport Basket", "titolo": "Eurolega: Real Madrid – Dubai Basketball", "tipo": "sport", "nota": "Basket europeo di vertice dal Movistar Arena"},
+    {"ora": "21:20", "canale": "Canale 5", "titolo": "Verità nascoste", "tipo": "inchiesta", "nota": "Approfondimento su cronaca e casi controversi"}
+  ],
+  "cult": [
+    {"titolo": "Ritorno al futuro", "anno": 1985, "rt": 93, "nota": "Marty, Doc e la DeLorean: avventura a 88 miglia orarie"},
+    {"titolo": "Mad Max: Fury Road", "anno": 2015, "rt": 97, "nota": "Inseguimento infinito nel deserto: action puro di George Miller"},
+    {"titolo": "Prova a prendermi", "anno": 2002, "rt": 96, "nota": "DiCaprio truffatore, Hanks lo bracca: Spielberg brillante"}
+  ],
+  "film_gratis": [
+    {"ora": "21:05", "canale": "20 Mediaset", "titolo": "Batman Begins", "anno": 2005, "rt": 85, "nota": "Nolan rifonda Batman: Christian Bale e le origini"},
+    {"ora": "21:35", "canale": "Rete 4", "titolo": "Codice d'onore", "anno": 1992, "rt": 85, "nota": "Cruise contro Nicholson: legal thriller da battute memorabili"},
+    {"ora": "21:24", "canale": "Italia 1", "titolo": "La banda dei Babbi Natale", "anno": 2010, "nota": "Aldo, Giovanni e Giacomo arrestati la notte di Natale"},
+    {"ora": "21:00", "canale": "Cine34", "titolo": "Ma che colpa abbiamo noi", "anno": 2003, "nota": "Verdone e la terapia di gruppo: commedia corale"}
+  ],
+  "fonti": [
+    "https://www.maridacaterini.it/programmazione-tv/499949-stasera-in-tv-martedi-29-dicembre-2026-programmi-film.html",
+    "https://cpop.it/notizie/sport-in-tv-oggi-martedi-29-dicembre-2026-orari-e-canali-di-calcio-basket-e-volley",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-martedi-29-dicembre-premier-league-sci-alpino-e-italia-croazia-di-pallamano-985995",
+    "https://www.rottentomatoes.com/m/back_to_the_future",
+    "https://www.rottentomatoes.com/m/mad_max_fury_road",
+    "https://www.rottentomatoes.com/m/catch_me_if_you_can",
+    "https://www.rottentomatoes.com/m/few_good_men",
+    "https://editorial.rottentomatoes.com/guide/all-batman-movies-ranked/"
+  ]
+}
