@@ -1,33 +1,40 @@
 {
-  "giorno": "2026-12-29",
-  "generato": "2026-12-29T09:10:00+01:00",
-  "titolo": "Martedì: doppia Premier su Sky, derby di Lisbona su DAZN, Batman Begins in chiaro",
+  "giorno": "2026-12-30",
+  "generato": "2026-12-30T09:05:00+01:00",
+  "titolo": "Mercoledì: Aston Villa–Liverpool e Fulham–Arsenal su Sky, derby d'Italia del basket, Il cavaliere oscuro in chiaro",
   "in_evidenza": [
-    {"ora": "21:15", "canale": "Sky Sport Uno", "titolo": "Premier League: Everton – Manchester City", "tipo": "partita", "nota": "Il City di Guardiola in trasferta a Liverpool"},
-    {"ora": "20:30", "canale": "Sky Sport Calcio", "titolo": "Premier League: Tottenham – Brighton", "tipo": "partita", "nota": "Apre la serata di Premier League"},
-    {"ora": "21:45", "canale": "DAZN", "titolo": "Liga Portugal: Benfica – Sporting Lisbona", "tipo": "partita", "nota": "Il derby di Lisbona in diretta"},
-    {"ora": "21:00", "canale": "Sky Sport Basket", "titolo": "Eurolega: Real Madrid – Dubai Basketball", "tipo": "sport", "nota": "Basket europeo di vertice dal Movistar Arena"},
-    {"ora": "21:20", "canale": "Canale 5", "titolo": "Verità nascoste", "tipo": "inchiesta", "nota": "Approfondimento su cronaca e casi controversi"}
+    {"ora": "21:15", "canale": "Sky Sport Arena", "titolo": "Premier League: Aston Villa – Liverpool", "tipo": "partita", "nota": "Big match a Villa Park, anche su NOW"},
+    {"ora": "20:30", "canale": "Sky Sport (251)", "titolo": "Premier League: Fulham – Arsenal", "tipo": "partita", "nota": "L'Arsenal nel derby londinese a Craven Cottage, anche su NOW"},
+    {"ora": "20:30", "canale": "Sky Sport Uno", "titolo": "Eurolega: Virtus Bologna – Olimpia Milano", "tipo": "sport", "nota": "Il derby d'Italia del basket in Eurolega"},
+    {"ora": "21:15", "canale": "Sky Atlantic", "titolo": "Dopo la notte – La tragedia di Crans Montana", "tipo": "inchiesta", "nota": "Docuserie in prima tv sul rogo di Capodanno, tre episodi"},
+    {"ora": "21:20", "canale": "Canale 5", "titolo": "Panariello sotto l'albero – Il meglio", "tipo": "show", "nota": "Il meglio dello show natalizio; orario indicativo"}
   ],
   "cult": [
-    {"titolo": "Ritorno al futuro", "anno": 1985, "rt": 93, "nota": "Marty, Doc e la DeLorean: avventura a 88 miglia orarie"},
-    {"titolo": "Mad Max: Fury Road", "anno": 2015, "rt": 97, "nota": "Inseguimento infinito nel deserto: action puro di George Miller"},
-    {"titolo": "Prova a prendermi", "anno": 2002, "rt": 96, "nota": "DiCaprio truffatore, Hanks lo bracca: Spielberg brillante"}
+    {"titolo": "Snowpiercer", "anno": 2013, "rt": 94, "nota": "Bong Joon-ho: rivolta di classe su un treno nel gelo"},
+    {"titolo": "La bella e la bestia", "anno": 1991, "rt": 95, "nota": "Classico Disney animato: Belle, la Bestia e musiche memorabili"},
+    {"titolo": "Black Panther", "anno": 2018, "rt": 96, "nota": "Marvel nel Wakanda: re T'Challa contro Killmonger"}
   ],
   "film_gratis": [
-    {"ora": "21:05", "canale": "20 Mediaset", "titolo": "Batman Begins", "anno": 2005, "rt": 85, "nota": "Nolan rifonda Batman: Christian Bale e le origini"},
-    {"ora": "21:35", "canale": "Rete 4", "titolo": "Codice d'onore", "anno": 1992, "rt": 85, "nota": "Cruise contro Nicholson: legal thriller da battute memorabili"},
-    {"ora": "21:24", "canale": "Italia 1", "titolo": "La banda dei Babbi Natale", "anno": 2010, "nota": "Aldo, Giovanni e Giacomo arrestati la notte di Natale"},
-    {"ora": "21:00", "canale": "Cine34", "titolo": "Ma che colpa abbiamo noi", "anno": 2003, "nota": "Verdone e la terapia di gruppo: commedia corale"}
+    {"ora": "21:10", "canale": "20 Mediaset", "titolo": "Il cavaliere oscuro", "anno": 2008, "rt": 94, "nota": "Nolan, Bale e il Joker leggendario di Heath Ledger"},
+    {"ora": "21:10", "canale": "Rai Movie", "titolo": "Quando la moglie è in vacanza", "anno": 1955, "rt": 83, "nota": "Billy Wilder e Marilyn Monroe: commedia del vestito bianco"},
+    {"ora": "21:30", "canale": "Rai 2", "titolo": "Alice in Wonderland", "anno": 2010, "nota": "Tim Burton: Alice torna nel Paese delle Meraviglie"},
+    {"ora": "21:20", "canale": "Rai 4", "titolo": "Sting", "anno": 2024, "rt": 70, "nota": "Horror australiano: un ragno alieno cresce in condominio"}
   ],
   "fonti": [
-    "https://www.maridacaterini.it/programmazione-tv/499949-stasera-in-tv-martedi-29-dicembre-2026-programmi-film.html",
-    "https://cpop.it/notizie/sport-in-tv-oggi-martedi-29-dicembre-2026-orari-e-canali-di-calcio-basket-e-volley",
-    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-martedi-29-dicembre-premier-league-sci-alpino-e-italia-croazia-di-pallamano-985995",
-    "https://www.rottentomatoes.com/m/back_to_the_future",
-    "https://www.rottentomatoes.com/m/mad_max_fury_road",
-    "https://www.rottentomatoes.com/m/catch_me_if_you_can",
-    "https://www.rottentomatoes.com/m/few_good_men",
-    "https://editorial.rottentomatoes.com/guide/all-batman-movies-ranked/"
+    "https://www.maridacaterini.it/programmazione-tv/500070-stasera-in-tv-mercoledi-30-dicembre-2026-programmi-film.html",
+    "https://www.dituttounpop.it/guida-tv-mercoledi-30-dicembre-2026-cosa-vedere-stasera-in-tv/",
+    "https://www.mymovies.it/cinemanews/2026/197859/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-mercoledi-30-dicembre-2026-orari-e-canali-di-calcio-basket-e-volley",
+    "https://cpop.it/notizie/dove-vedere-aston-villa-liverpool-oggi-orario-canale-tv-e-streaming",
+    "https://cpop.it/notizie/dove-vedere-fulham-arsenal-oggi-30-dicembre-2026-orario-canali-tv-e-streaming",
+    "https://cpop.it/notizie/dove-vedere-dopo-la-notte-la-tragedia-di-crans-montana-oggi-orario-tv-e-streaming-della-docuserie",
+    "https://cpop.it/notizie/dove-vedere-panariello-sotto-lalbero-remix-stasera-30-dicembre-orario-canale-e-streaming",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-mercoledi-30-dicembre-premier-league-e-basket-986111",
+    "https://editorial.rottentomatoes.com/guide/all-bong-joon-ho-movies-ranked-by-tomatometer/",
+    "https://www.rottentomatoes.com/m/beauty_and_the_beast_1991",
+    "https://www.rottentomatoes.com/m/black_panther_2018",
+    "https://www.rottentomatoes.com/m/the_dark_knight",
+    "https://www.rottentomatoes.com/m/seven_year_itch",
+    "https://www.rottentomatoes.com/m/sting"
   ]
 }
