@@ -1,0 +1,35 @@
+{
+  "giorno": "2026-12-31",
+  "generato": "2026-12-31T08:55:00+01:00",
+  "titolo": "Capodanno: Mattarella, concerti da Palermo e Alghero, Star Trek e Banfi in chiaro",
+  "in_evidenza": [
+    {"ora": "20:30", "canale": "Rai 1 e reti principali", "titolo": "Messaggio di fine anno del Presidente Mattarella", "tipo": "inchiesta", "nota": "Il tradizionale discorso del Capo dello Stato"},
+    {"ora": "21:00", "canale": "Rai 1", "titolo": "L'Anno che Verrà 2027", "tipo": "show", "nota": "Marco Liorni da Palermo, conto alla rovescia fino a mezzanotte"},
+    {"ora": "21:20", "canale": "Canale 5", "titolo": "Capodanno in musica", "tipo": "show", "nota": "Panicucci da Alghero con Gigi D'Alessio, The Kolors, Patty Pravo"},
+    {"ora": "21:30", "canale": "Nove", "titolo": "Tutti cantano i Queen", "tipo": "show", "nota": "Prima tv, poi Queen in concerto a Wembley 1986"},
+    {"ora": "21:15", "canale": "Sky Uno", "titolo": "MasterChef Italia 16", "tipo": "show", "nota": "Due nuovi episodi in prima tv, anche su NOW"}
+  ],
+  "cult": [
+    {"titolo": "Lo squalo", "anno": 1975, "rt": 97, "nota": "Spielberg: lo squalo bianco terrorizza Amity Island"},
+    {"titolo": "Frankenstein Junior", "anno": 1974, "rt": 94, "nota": "Mel Brooks e Gene Wilder: parodia horror irresistibile"},
+    {"titolo": "Monty Python e il Sacro Graal", "anno": 1975, "rt": 92, "nota": "Re Artù e cavalieri nella follia dei Monty Python"}
+  ],
+  "film_gratis": [
+    {"ora": "21:10", "canale": "20 Mediaset", "titolo": "Star Trek", "anno": 2009, "rt": 94, "nota": "J.J. Abrams rilancia l'Enterprise; segue Into Darkness"},
+    {"ora": "21:22", "canale": "Italia 1", "titolo": "Beetlejuice Beetlejuice", "anno": 2024, "rt": 76, "nota": "Prima tv: Tim Burton e Michael Keaton tornano"},
+    {"ora": "21:00", "canale": "Cine34", "titolo": "L'allenatore nel pallone", "anno": 1984, "nota": "Lino Banfi è Oronzo Canà, versione restaurata"},
+    {"ora": "21:10", "canale": "Rai Movie", "titolo": "The Rocky Horror Picture Show", "anno": 1975, "rt": 81, "nota": "Cult musicale con Tim Curry e Susan Sarandon"}
+  ],
+  "fonti": [
+    "https://www.maridacaterini.it/programmazione-tv/500104-stasera-in-tv-giovedi-31-dicembre-2026-capodanno-film.html",
+    "https://www.dituttounpop.it/guida-tv-giovedi-31-dicembre-2026-cosa-vedere-stasera-in-tv/",
+    "https://cpop.it/notizie/guida-tv-giovedi-31-dicembre-2026-cosa-vedere-stasera-in-tv",
+    "https://cpop.it/notizie/sport-in-tv-oggi-giovedi-31-dicembre-2026-orari-e-canali-di-calcio-tennis-e-basket",
+    "https://www.rottentomatoes.com/m/jaws",
+    "https://www.rottentomatoes.com/m/young_frankenstein",
+    "https://www.rottentomatoes.com/m/monty_python_and_the_holy_grail",
+    "https://www.rottentomatoes.com/m/star_trek_11",
+    "https://www.rottentomatoes.com/m/beetlejuice_beetlejuice",
+    "https://www.rottentomatoes.com/m/rocky_horror_picture_show"
+  ]
+}
