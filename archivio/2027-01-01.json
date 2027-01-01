@@ -1,0 +1,35 @@
+{
+  "giorno": "2027-01-01",
+  "generato": "2027-01-01T08:55:00+01:00",
+  "titolo": "Capodanno: Leeds-Everton su Sky, Crozza su Nove, Frankenstein Junior su TV8",
+  "in_evidenza": [
+    {"ora": "21:00", "canale": "Sky Sport Uno / Sky Sport Calcio", "titolo": "Leeds – Everton", "tipo": "partita", "nota": "Premier League in diretta, l'unica partita della serata"},
+    {"ora": "20:35", "canale": "La7", "titolo": "Barbero Risponde", "tipo": "show", "nota": "Alessandro Barbero risponde alle domande di storia"},
+    {"ora": "21:25", "canale": "Rai 2", "titolo": "DOC", "tipo": "show", "nota": "Medical americano, episodi in prima tv"},
+    {"ora": "21:30", "canale": "Nove", "titolo": "I migliori Fratelli di Crozza", "tipo": "show", "nota": "Il meglio di imitazioni e monologhi di Crozza"}
+  ],
+  "cult": [
+    {"titolo": "Trappola di cristallo", "anno": 1988, "rt": 94, "nota": "Bruce Willis contro i terroristi al Nakatomi Plaza"},
+    {"titolo": "Edge of Tomorrow – Senza domani", "anno": 2014, "rt": 91, "nota": "Tom Cruise ed Emily Blunt rivivono la stessa battaglia"},
+    {"titolo": "Il cavaliere oscuro", "anno": 2008, "rt": 94, "nota": "Nolan: Batman contro il Joker di Heath Ledger"}
+  ],
+  "film_gratis": [
+    {"ora": "21:40", "canale": "TV8", "titolo": "Frankenstein Junior", "anno": 1974, "rt": 94, "nota": "Mel Brooks e Gene Wilder, parodia horror irresistibile"},
+    {"ora": "21:07", "canale": "Twentyseven", "titolo": "Willy Wonka e la fabbrica di cioccolato", "anno": 1971, "rt": 84, "nota": "Gene Wilder nella fabbrica più dolce del cinema"},
+    {"ora": "21:25", "canale": "Italia 1", "titolo": "Forrest Gump", "anno": 1994, "nota": "Tom Hanks attraversa la storia americana, sei Oscar"},
+    {"ora": "21:10", "canale": "20 Mediaset", "titolo": "Operazione U.N.C.L.E.", "anno": 2015, "nota": "Spy story anni '60 firmata Guy Ritchie, ritmo e stile"}
+  ],
+  "fonti": [
+    "https://www.maridacaterini.it/programmazione-tv/500105-stasera-in-tv-venerdi-1-gennaio-2027-programmi-film.html",
+    "https://www.mymovies.it/cinemanews/2026/197879/",
+    "https://cpop.it/notizie/guida-tv-venerdi-1-gennaio-2027-cosa-vedere-stasera-in-tv",
+    "https://www.dituttounpop.it/guida-tv-venerdi-1-gennaio-2026-cosa-vedere-in-tv-stasera/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-venerdi-1-gennaio-2027-orari-e-canali-di-calcio-motori-e-basket",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-venerdi-1-gennaio-saudi-league-con-ronaldo-e-leeds-everton-di-premier-986337",
+    "https://www.rottentomatoes.com/m/die_hard",
+    "https://www.rottentomatoes.com/m/live_die_repeat_edge_of_tomorrow",
+    "https://www.rottentomatoes.com/m/the_dark_knight",
+    "https://www.rottentomatoes.com/m/young_frankenstein",
+    "https://www.rottentomatoes.com/m/willy_wonka_and_the_chocolate_factory"
+  ]
+}
