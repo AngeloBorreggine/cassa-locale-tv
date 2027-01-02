@@ -1,0 +1,37 @@
+{
+  "giorno": "2027-01-02",
+  "generato": "2027-01-02T08:55:00+01:00",
+  "titolo": "Monza-Milan su Sky e DAZN, Il Volo su Canale 5, Ratatouille su Rai 2",
+  "in_evidenza": [
+    {"ora": "20:45", "canale": "Sky Sport Uno / Sky Sport Calcio / DAZN", "titolo": "Monza – Milan", "tipo": "partita", "nota": "Serie A, il big match del sabato sera"},
+    {"ora": "21:00", "canale": "DAZN", "titolo": "Espanyol – Barcellona", "tipo": "partita", "nota": "Liga, derby di Barcellona in diretta"},
+    {"ora": "20:00", "canale": "Sky Sport Basket", "titolo": "Reggio Emilia – Roma Basketball", "tipo": "sport", "nota": "Lega Basket Serie A in diretta"},
+    {"ora": "21:20", "canale": "Canale 5", "titolo": "Il Volo – Uno per tutti", "tipo": "show", "nota": "Ultima puntata dello show musicale del trio"},
+    {"ora": "21:30", "canale": "Rai 1", "titolo": "48° Festival Internazionale del Circo di Montecarlo", "tipo": "show", "nota": "I migliori numeri dal tendone del Principato"}
+  ],
+  "cult": [
+    {"titolo": "Alien", "anno": 1979, "rt": 93, "nota": "Ridley Scott: Ripley contro lo xenomorfo sulla Nostromo"},
+    {"titolo": "Toy Story – Il mondo dei giocattoli", "anno": 1995, "rt": 100, "nota": "Woody e Buzz, il primo lungometraggio Pixar"},
+    {"titolo": "Gravity", "anno": 2013, "rt": 96, "nota": "Sandra Bullock alla deriva nello spazio, regia di Cuarón"}
+  ],
+  "film_gratis": [
+    {"ora": "21:30", "canale": "Rai 2", "titolo": "Ratatouille", "anno": 2007, "rt": 96, "nota": "Pixar: un topo chef a Parigi, capolavoro per tutti"},
+    {"ora": "21:07", "canale": "Twentyseven", "titolo": "Superman", "anno": 1978, "rt": 87, "nota": "Christopher Reeve, il cinecomic che ha fatto scuola"},
+    {"ora": "21:10", "canale": "Rai Movie", "titolo": "Green Book", "anno": 2018, "rt": 77, "nota": "Mortensen e Ali in viaggio, Oscar miglior film"},
+    {"ora": "23:05", "canale": "Italia 1", "titolo": "Gremlins", "anno": 1984, "nota": "Joe Dante: creaturine e caos, perfetto in seconda serata"}
+  ],
+  "fonti": [
+    "https://www.maridacaterini.it/programmazione-tv/500106-stasera-in-tv-sabato-2-gennaio-2027-programmi-e-film.html",
+    "https://www.mymovies.it/cinemanews/2027/197884/",
+    "https://cpop.it/notizie/guida-tv-sabato-2-gennaio-2027-cosa-vedere-stasera-in-tv",
+    "https://www.dituttounpop.it/guida-tv-sabato-2-gennaio-2027-cosa-vedere-stasera-in-tv/",
+    "https://cpop.it/notizie/sport-in-tv-oggi-sabato-2-gennaio-2027-orari-e-canali-di-calcio-tennis-e-basket",
+    "https://www.virgilio.it/sport/sport-oggi-in-tv-la-programmazione-di-sabato-2-gennaio-serie-a-premier-sci-alpino-e-rugby-986368",
+    "https://www.rottentomatoes.com/m/alien",
+    "https://www.rottentomatoes.com/m/toy_story",
+    "https://www.rottentomatoes.com/m/gravity_2013",
+    "https://www.rottentomatoes.com/m/ratatouille",
+    "https://www.rottentomatoes.com/m/superman_the_movie",
+    "https://www.rottentomatoes.com/m/green_book"
+  ]
+}
